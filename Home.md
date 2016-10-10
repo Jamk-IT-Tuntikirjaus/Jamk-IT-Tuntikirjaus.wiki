@@ -4,3 +4,4 @@ Welcome to the Jamk-IT-Tuntikirjaus wiki!
 [Personas](Personas)  
 [Tiimin statusraportti](tiimin-statusraportti)  
 [Use cases](use-cases)  
+[User stories](user-stories)  
