@@ -85,7 +85,7 @@ As a System Admin, I need to be able to edit system configurations.
 
 ### Diagram
 
-![](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
+[!heee](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
 
 Actor: system administrator
 
