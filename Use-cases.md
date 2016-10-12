@@ -79,6 +79,47 @@ Whenever new meters need to be added.
 
 ### 2. View changelogs - Lauri
 
-### 3. Edit configs - Eetu
+### 3. Edit configurations
+
+As a System Admin, I need to be able to edit system configurations.
+
+### Diagram
+
+![](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Configurations)
+
+Actor: system administrator
+
+### Author Eetu Manninen
+
+* 12.10.2016 / V 0.1
+
+### Pre information
+
+* System admin is logged in and is using supported browser.
+
+### Use case description
+
+* System admin logs into the website.
+* System admin opens the configuration tab.
+* System admin chooses a setting and gets more detailed view of the available settings.
+
+### Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
+
+
+### Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Service is down | Call the office installer |
+
+### End result
+
+Sys Admin has successfully edited a setting.
+
+## Use frequency
+
+Whenever settings need to be changed or new users to be created.
 
 ### 4. Full control - Eetu
