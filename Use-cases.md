@@ -6,6 +6,9 @@ Use cases that have come up from now in a non definitive arrangement
 
 ### Record working hours
 
+* use case
+  * huh
+
 ### View work done
 
 ### Set required working hours
