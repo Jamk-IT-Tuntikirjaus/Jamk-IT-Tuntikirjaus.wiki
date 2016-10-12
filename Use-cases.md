@@ -4,29 +4,27 @@ Use cases that have come up from now in a non definitive arrangement
 
 ## Lecturer
 
-### Record working hours
-
-- Elli
+### Record working hours - Elli
 
 * use case
   * huh
 
-### View work done
+### View work done - Elli
 
-### Set required working hours
+### Set required working hours - JM
 
-### Edit record
+### Edit record - JM
 
 ## Head of Teaching
 
-### View summary
+### View summary - Simo
 
 ## System administrator
 
-### Edit user groups
+### Edit user groups - Simo
 
-### View changelogs
+### View changelogs - Lauri
 
-### Edit configs
+### Edit configs - Eetu
 
-### Full control
+### Full control - Eetu
