@@ -85,7 +85,7 @@ As a System Admin, I need to be able to edit system configurations.
 
 ### Diagram
 
-![Configuration UML](https://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
+![Configuration UML](https://student.labranet.jamk.fi/~H3667/Gantt.png)
 
 Actor: system administrator
 
