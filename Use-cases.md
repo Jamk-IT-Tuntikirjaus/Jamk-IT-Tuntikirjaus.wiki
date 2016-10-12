@@ -6,27 +6,27 @@ Käyttäkää notepad ja paste tänne!
 
 ## Lecturer
 
-### Record working hours - Elli
+### 1. Record working hours - Elli
 
 * use case
   * huh
 
-### View work done - Elli
+### 2. View work done - Elli
 
-### Set required working hours - JM
+### 3. Set required working hours - JM
 
-### Edit record - JM
+### 4. Edit record - JM
 
 ## Head of Teaching
 
-### View summary - Simo
+### 1. View summary - Simo
 
 ## System administrator
 
-### Edit user groups - Simo
+### 1. Edit user groups - Simo
 
-### View changelogs - Lauri
+### 2. View changelogs - Lauri
 
-### Edit configs - Eetu
+### 3. Edit configs - Eetu
 
-### Full control - Eetu
+### 4. Full control - Eetu
