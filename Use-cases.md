@@ -6,6 +6,8 @@ Use cases that have come up from now in a non definitive arrangement
 
 ### Record working hours
 
+- Elli
+
 * use case
   * huh
 
