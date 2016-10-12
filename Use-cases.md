@@ -2,6 +2,8 @@ Use cases that have come up from now in a non definitive arrangement
 
 # Use Cases
 
+Käyttäkää notepad ja paste tänne!
+
 ## Lecturer
 
 ### Record working hours - Elli
