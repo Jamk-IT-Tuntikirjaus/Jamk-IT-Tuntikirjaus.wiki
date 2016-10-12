@@ -1,4 +1,4 @@
-Use cases that have come up from now in a non definitive arrangement
+Use cases that have come up from now in a nondefinitive arrangement
 
 # Use Cases
 
@@ -23,14 +23,14 @@ Actor: field installer
 * 23.5.2016 / V 0.1  
 * Process: Meter installation		
 
-## Preinformation
+## Pre information
 
 * There are open work assignments.
 * Field installer has the mobile application installed, and is logged in.      
 
 ## Use case description
 
-* Field installer logs in to Instapp.
+* Field installer logs into Instapp.
 * Field installer opens a list of tasks.
 * Field installer selects a task, gets more detailed view of the task and accepts it.
 
@@ -47,7 +47,7 @@ Actor: field installer
 
 ## End result
 
-Field installer has succesfully received the open work assignments.
+Field installer has successfully received the open work assignments.
 
 ## Use frequency
 
@@ -85,7 +85,6 @@ As a System Admin, I need to be able to edit system configurations.
 
 ### Diagram
 
-![](https://pbs.twimg.com/media/Cbg6oKqUkAI2PAB.jpg)
 ![Configuration UML](https://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
 
 Actor: system administrator
