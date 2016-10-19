@@ -2,8 +2,6 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 # Use Cases
 
-Lecturer logs in to the program. He wants to record this weeks work hours. He selects the courses and (checks the ones he kept). He clicks save. 
-Then he notices that he made a mistake. He then edits the choices so that they are correct and saves again. 
 
 [Example use case](#example-use-case)  
 
@@ -11,7 +9,9 @@ Then he notices that he made a mistake. He then edits the choices so that they a
 
 # Example use case 
 
-As a field installer I need to be able to receive work assignments from the office installer.
+
+Lecturer logs in to the program. He wants to record this weeks work hours. He selects the courses and (checks the ones he kept). He clicks save. 
+Then he notices that he made a mistake. He then edits the choices so that they are correct and saves again. 
 
 ## Diagram
 
