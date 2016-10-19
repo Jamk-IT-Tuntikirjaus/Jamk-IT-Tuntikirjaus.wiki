@@ -31,9 +31,10 @@ Actor: field installer
 
 ## Use case description
 
-* Field installer logs into Instapp.
-* Field installer opens a list of tasks.
-* Field installer selects a task, gets more detailed view of the task and accepts it.
+* Head of teaching opens the program.
+* User views his subordinates.
+* User picks the subordinate he wants to view closer. 
+* User gets report of his subordinates work.  
 
 ##Blueprint diagram
 
