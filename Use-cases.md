@@ -2,7 +2,8 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 # Use Cases
 
-Käyttäkää notepad ja paste tänne!
+Lecturer logs in to the program. He wants to record this weeks work hours. He selects the courses and (checks the ones he kept). He clicks save. 
+Then he notices that he made a mistake. He then edits the choices so that they are correct and saves again. 
 
 [Example use case](#example-use-case)  
 
@@ -25,8 +26,8 @@ Actor: field installer
 
 ## Pre information
 
-* There are open work assignments.
-* Field installer has the mobile application installed, and is logged in.      
+* At this point we have identified users and made user stories for them. Those user stories were used to make user case examples. 
+
 
 ## Use case description
 
