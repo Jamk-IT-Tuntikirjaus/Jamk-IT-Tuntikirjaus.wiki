@@ -14,7 +14,7 @@ As a field installer I need to be able to receive work assignments from the offi
 
 ## Diagram
 
-![](https://www.lucidchart.com/publicSegments/view/dd378ebd-7792-4921-a40d-9197adb4f823/image.png)
+http://yuml.me/diagram/plain/usecase/
 
 Actor: field installer
 
