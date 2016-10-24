@@ -95,32 +95,25 @@ Software sub-sections/blocks
 
 ## The most important features
 
-  * The most important features: Database, Game (code and logic)
-  * The essential features: Database and the game
+  * The most important features: Databas
+  * The essential features: Database 
 
 ### Feature 1
 
-Quiz-game (code and logic)
-  * Description: A quiz game for nursing students in order to memorize drugs and medical knowledge
-  * Requirements of the feature: The game requires the user to know the following about drugs: side effects, product names, intended use, administration, and conversion calculations
-  * UI-View: [Mockup Model] (https://www.fluidui.com/editor/live/preview/p_fIQE7dpBAkkh3TOQBeByyqNViIChAl0E.1455521312492)
-  * To be noted during testing: The game should be usable for medical students of all levels
+
 
 ### Feature 2
 
 Database
-  * Description: A drug database for the game
-  * Requirements of the feature: Most common drugs should be featured
-  * To be noted during testing: That it works as intended
- ![](http://student.labranet.jamk.fi/~H9142/projectdisp/dbplan.png)
+  * Description: 
+  * Requirements of the feature:
+  * 
 
 ## Use-Cases
 
 User story | Actor | 
 ---|---|---
-A nurse that is preparing for an IV-test.  | Nurse |
-As a nursing student, I want to get excellent test grade so I can ask for stipend. | Student |
-As a teacher I want improve my students' knowledge so more students pass my tests. | Teacher |
+
 
 ## Risks
 
@@ -232,13 +225,8 @@ Risk Factor (R) (V*P = R)
 
 Functionality and implementation order
 
-  * Feature 2 (Database) - March 2016
-  * Feature 1 (Game) - April 2016
+  *
 
 # Sources and additional information
 
-* [Requirement specification template](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md)
-* [Project Plan](https://github.com/MikPak/Iaso/wiki/Project-plan)
-* [Gannt Chart](https://drive.google.com/folderview?id=0B2lyrNivVw3rVDR3OWRuTVh1ckU&usp=sharing)
-* [FluidUI mockup](https://www.fluidui.com/editor/live/preview/p_fIQE7dpBAkkh3TOQBeByyqNViIChAl0E.1455521312492)
-* [Sprint backlog](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/sprint-backlog)
+
