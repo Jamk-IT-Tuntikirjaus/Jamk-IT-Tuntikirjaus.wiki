@@ -8,8 +8,8 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 | Aihe | Aloitettu | Tehty |
 |:-:|:-:|:-:|
-| Use case | 👍 | 👎 |
 | Dokumentaatio | 👍 | 👎 |
+| Use case | 👍 | 👎 |
 
 ## Edistymisiä
 
