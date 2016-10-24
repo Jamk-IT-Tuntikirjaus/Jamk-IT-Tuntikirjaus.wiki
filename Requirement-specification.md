@@ -63,7 +63,7 @@ For more:
 Supervisors :
 
 * Marko ”NarsuMan” Rintamäki, marko.rintamaki@jamk.fi
-* Esa Salmikangas, esa.sarmikangas@jamk.fi
+* Esa Salmikangas, esa.salmikangas@jamk.fi
 
 Client : Niilo Kuokkanen, Niilo.kuokkanen@jamk.fi
 
