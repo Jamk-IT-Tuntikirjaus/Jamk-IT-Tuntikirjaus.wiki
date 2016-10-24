@@ -6,12 +6,10 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 # Tiimin yleistilanne
 
-| Aihe | Tekeillä | Tehty |
+| Aihe | Aloitettu | Tehty |
 |:-:|:-:|:-:|
-| Use case | Ok | NOk
-* Use caset tekeillä
-* Dokumentaatio aloitettu
-* 
+| Use case | 👍 | 👎 |
+| Dokumentaatio | 👍 | 👎 |
 
 ## Edistymisiä
 
