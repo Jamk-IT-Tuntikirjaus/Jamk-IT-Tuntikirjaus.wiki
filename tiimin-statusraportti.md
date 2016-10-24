@@ -31,23 +31,23 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Työskentelytilat | D322B | 10.10.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
-| Työkalut ja koneet | Projektitilan tietokoneilla | Ohjaaja + Tiimi ||
-| Versiohallinta + lähdekoodi | Github | ||
-| Tehtävien hallinta | Yhessä sovitaan |||
-| Kommunikaatio toimeksiantalle | Slack | ||
+| Työkalut ja koneet | Projektitilan tietokoneilla | | Ohjaaja + Tiimi | |
+| Versiohallinta + lähdekoodi | Github | | |
+| Tehtävien hallinta | Yhessä sovitaan | | |
+| Kommunikaatio toimeksiantalle | Slack | | |
 
 
-### Projektidokumentaatio
+### Projektidokumentaatio, Katselmointi ennen 1.12.2016
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksyi | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Esiprojektisuunnitelma | Katselmointi ennen 1.12.2016 | 24.10.2016 | Tiimi(-Eetu) | Lauri |
 | Esivaatimusmäärittely | Katselmointi ennen 1.12.2016 | 24.10.2016 | Tiimi(-Eetu) | Elli |
-| Projektisuunnitelma   | Katsotaan uudelleen ensivuonna | | | Lauri |
-| Vaatimusmäärittely | Katsotaan uudelleen ensivuonna | | | Elli |
-| Testaussuunnitelma | - | | | Simo |
+| Projektisuunnitelma   |  | | | Lauri |
+| Vaatimusmäärittely | - | | | Elli |
+| Testaussuunnitelma | Katselmointi ennen 1.12.2016 | | | Simo |
 | Lähdekoodi | - | | | ? |
-| Tekninendokumentaatio (Arkkitehtuuri+toiminnallinenmäärittely) | - | | | Juha-Matti |
-| Käyttöohje | - | | | Eetu |
+| Tekninendokumentaatio (Arkkitehtuuri + toiminnallinenmäärittely) | Katselmointi ennen 1.12.2016 | | | Juha-Matti |
+| Käyttöohje | Katselmointi ennen 1.12.2016 | | | Eetu |
 | Oppimispäiväkirja | - |  | | Yksilöittäin? |
 
