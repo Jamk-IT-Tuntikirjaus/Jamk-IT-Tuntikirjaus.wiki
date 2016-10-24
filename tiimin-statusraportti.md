@@ -27,11 +27,11 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Työskentelytilat | Missä tilassa ryhmä toimii? | x.y.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
-| Työkalut ja koneet | Millä välineillä työskennellään? | Ohjaaja + Tiimi ||
-| Versiohallinta + lähdekoodi | Tiimillä on selvyys minne tuotos tallennetaan | ||
-| Tehtävien hallinta | Miten työnjakoa hoidetaan |||
-| Kommunikaatio toimeksiantalle | | ||
+| Työskentelytilat | D322B | 10.10.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
+| Työkalut ja koneet | Projektitilan tietokoneilla | Ohjaaja + Tiimi ||
+| Versiohallinta + lähdekoodi | Github | ||
+| Tehtävien hallinta | Yhessä sovitaan |||
+| Kommunikaatio toimeksiantalle | Slack | ||
 
 
 ### Projektidokumentaatio
