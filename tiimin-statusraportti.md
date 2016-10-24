@@ -10,6 +10,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 |:-:|:-:|:-:|
 | Dokumentaatio | 👍 | 👎 |
 | Use case | 👍 | 👎 |
+| Vaatimusmäärittely | 👍 | 👎 |
 
 ## Edistymisiä
 
