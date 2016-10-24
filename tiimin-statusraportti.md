@@ -6,7 +6,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 # Tiimin yleistilanne
 
-||||
+|:-:|:-:|:-:|
 * Use caset tekeillä
 * Dokumentaatio aloitettu
 * 
