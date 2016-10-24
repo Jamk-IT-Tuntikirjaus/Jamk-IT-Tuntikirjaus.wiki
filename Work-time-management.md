@@ -14,7 +14,8 @@
 |:-:|:-:|:-:|
 | 28.9 | 3h | Eka tapaaminen asiakkaan kanssa |
 | 10.10 | ½h | Tapaaminen D322B:ssä, kuikkimassa? |
-| Yhteensä | 3½h |
+| 24.10 | 1h | Katselmointi |
+| Yhteensä | 4½h |
 
 ## Elli
 
