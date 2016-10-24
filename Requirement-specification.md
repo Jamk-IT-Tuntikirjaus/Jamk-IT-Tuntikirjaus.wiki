@@ -62,17 +62,16 @@ For more:
 
 Supervisors :
 
-* Marko ”NarsuMan” Rintamäki, Marko.rintamaki@jamk.fi
-* Paavo Nelimarkka, Paavo.nelimarkka@jamk.fi 
-* Matti Mieskolainen matti.mieskolainen@jamk.fi
+* Marko ”NarsuMan” Rintamäki, marko.rintamaki@jamk.fi
+* Esa Salmikangas, esa.sarmikangas@jamk.fi
 
 Client : Niilo Kuokkanen, Niilo.kuokkanen@jamk.fi
 
 ## Customer Profiles
 
-  * Client 1, Nurse
-  * Client 2, Student
-  * Client 3, Teacher
+  * Client 1, Lecturer
+  * Client 2, Head of teaching
+  * Client 3, Admins
 
 ## Stakeholder map
 
