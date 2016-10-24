@@ -8,52 +8,45 @@ Use cases that have come up from now in a nondefinitive arrangement
 <hr>
 
 # Example use case 
+As a system administrator I want to view change logs to detect unusual activity in system
 
-
-Lecturer logs in to the program. He wants to record this weeks work hours. He selects the courses and (checks the ones he kept). He clicks save. 
-Then he notices that he made a mistake. He then edits the choices so that they are correct and saves again. 
-
-## Diagram
+#### Diagram
 
 http://yuml.me/047b7859
 
-Actor: field installer
+Actor: System administrator
 
-## Author Ruben Laube-Pohto
+#### Author Lauri Mäkinen
 
-* 23.5.2016 / V 0.1  
-* Process: Meter installation		
+* 24.10.2016 / V 0.1  
+* Process: View changelogs		
 
-## Pre information
+#### Pre information
 
-* At this point we have identified users and made user stories for them. Those user stories were used to make user case examples. 
+* System administrator (SA) is logged in
 
+#### Use case description
 
-## Use case description
+* SA browses to logs tab
+* SA selects which log to view
+* SA views changelog
 
-* Head of teaching opens the program.
-* User views his subordinates.
-* User picks the subordinate he wants to view closer. 
-* User gets report of his subordinates work.  
+######## Blueprint diagram
 
-##Blueprint diagram
-
-![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
-
-
-## Exceptions
+#### Exceptions
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
-| Ex1 | Service is down | Call the office installer |
+| Ex1 | Service is down | Reboot the service |
+| Ex2 | Changelog file is corrupted | Cry a bit and then make backup system |
 
-## End result
+#### End result
 
-Field installer has successfully received the open work assignments.
+SA has successfully viewed changelogs
 
-## Use frequency
+#### Use frequency
 
-Whenever new meters need to be added.
+SA views logs daily or weekly
 
 <hr>
 
@@ -81,47 +74,91 @@ Whenever new meters need to be added.
 
 ### 2. View changelogs - Lauri
 
+As a system administrator I want to view change logs to detect unusual activity in system
+
+#### Diagram
+
+http://yuml.me/047b7859
+
+Actor: System administrator
+
+#### Author Lauri Mäkinen
+
+* 24.10.2016 / V 0.1  
+* Process: View changelogs		
+
+#### Pre information
+
+* System administrator (SA) is logged in
+
+#### Use case description
+
+* SA browses to logs tab
+* SA selects which log to view
+* SA views changelog
+
+######## Blueprint diagram
+
+#### Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Service is down | Reboot the service |
+| Ex2 | Changelog file is corrupted | Cry a bit and then make backup system |
+
+#### End result
+
+SA has successfully viewed changelogs
+
+#### Use frequency
+
+SA views logs daily or weekly
+
+<hr>
+
 ### 3. Edit configurations
 
 As a System Admin, I need to be able to edit system configurations.
 
-### Diagram
+#### Diagram
 
 ![Configuration UML](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
 
 Actor: system administrator
 
-### Author Eetu Manninen
+#### Author Eetu Manninen
 
 * 12.10.2016 / V 0.1
 
-### Pre information
+#### Pre information
 
 * System admin is logged in and is using supported browser.
 
-### Use case description
+#### Use case description
 
 * System admin logs into the website.
 * System admin opens the configuration tab.
 * System admin chooses a setting and gets more detailed view of the available settings.
 
-### Blueprint diagram
+#### Blueprint diagram
 
 ![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
 
 
-### Exceptions
+#### Exceptions
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
 | Ex1 | Service is down | Call the office installer |
 
-### End result
+#### End result
 
 Sys Admin has successfully edited a setting.
 
-## Use frequency
+#### Use frequency
 
 Whenever settings need to be changed or new users to be created.
+
+<hr>
 
 ### 4. Full control - Eetu
