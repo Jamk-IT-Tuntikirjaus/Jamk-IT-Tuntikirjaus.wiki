@@ -162,3 +162,45 @@ Whenever settings need to be changed or new users to be created.
 <hr>
 
 ### 4. Full control - Eetu
+
+As a System Admin, I need to have full control of the whole system.
+
+#### Diagram
+
+![Configuration UML](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Full_Control.png)
+
+Actor: system administrator
+
+#### Author Eetu Manninen
+
+* 12.10.2016 / V 0.1
+
+#### Pre information
+
+* System admin is logged in and is using supported browser.
+
+#### Use case description
+
+* System admin logs into the website.
+* System admin chooses any tab he wishes.
+* System admin makes changes that he deems necessary.
+
+#### Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
+
+
+#### Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Service is down | Check what is wrong |
+| Ex1 | Db is corrupted | Get the backup db   |
+
+#### End result
+
+Sys Admin has successfully done what he willed.
+
+#### Use frequency
+
+Whenever system admin needs to perform an operation requiring highest clearance level.
