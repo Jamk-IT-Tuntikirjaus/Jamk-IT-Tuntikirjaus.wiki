@@ -38,16 +38,14 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksyi | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Salassapitosopimus | tarvitaanko? |  ||
-| Esiprojektisuunnitelma | tarvitaanko?  |  ||
-| Esivaatimusmäärittely | | ||
-| Projektisuunnitelma   | ||
-| Esivaatimusmäärittely | | ||
-| Vaatimusmäärittely | | ||
-| Testaussuunnitelma | | ||
-| Julkaisusuunnitelma | | ||
-| Lähdekoodi | | ||
-| Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | | ||
-| Käyttöohje | | ||
-| Oppimispäiväkirja | |  ||
+| Esiprojektisuunnitelma | Katselmointi ennen 1.12.2016 |  ||
+| Esivaatimusmäärittely | Katselmointi ennen 1.12.2016 | ||
+| Projektisuunnitelma   | Katsotaan uudelleen ensivuonna ||
+| Vaatimusmäärittely | Katsotaan uudelleen ensivuonna | ||
+| Testaussuunnitelma | - | ||
+| Julkaisusuunnitelma | - | ||
+| Lähdekoodi | - | ||
+| Tekninendokumentaatio (Arkkitehtuuri+toiminnallinenmäärittely) | - | ||
+| Käyttöohje | - | ||
+| Oppimispäiväkirja | - |  ||
 
