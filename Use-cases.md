@@ -93,7 +93,6 @@ Actor: Lecturer ---> Set requirement for working hours
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
-| Ex1 | Cant see work done view | Ask system administrator for help |
 | Ex3 | Program doesn't accept required workhour | Notify system administrator for bug |
 | Ex4 | Program got a wrong required workhour | Input new working hour |
 | Ex5 | Program doesn't show diagram as it should | Notify system administrator for bug |
