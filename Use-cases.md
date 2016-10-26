@@ -66,24 +66,24 @@ As a lecturer, I want to set required working hours so I can see the progress in
 
 #### Diagram
 
-http://yuml.me/047b7859
-
-Actor: Lecturer
+Actor: Lecturer ---> Set requirement for working hours
+                ---> See working hours and required hours
+                ---> See difference of working hours and required working hours
 
 #### Author Juha-Matti Kokkonen
 
-* 26.10.2016 / V 0.1  
-* Process: View changelogs		
+* 26.10.2016 / V 0.1
+* Process: Set required working hour for assingment
 
-#### Pre information
+#### Requirement
 
-* System administrator (SA) is logged in
+* Lecturer (L) is logged in
 
 #### Use case description
 
-* SA browses to logs tab
-* SA selects which log to view
-* SA views changelog
+* L views working hours of assingment, only seeing his current working hours in diagram
+* L inputs required working hours to program
+* L can now see in view current working hours and required working hours in simple diagram
 
 ######## Blueprint diagram
 
@@ -91,18 +91,65 @@ Actor: Lecturer
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
-| Ex1 | Service is down | Reboot the service |
-| Ex2 | Changelog file is corrupted | Cry a bit and then make backup system |
+| Ex1 | Cant see work done view | Ask system administrator for help |
+| Ex3 | Program doesn't accept required workhour | Notify system administrator for bug |
+| Ex4 | Program got a wrong required workhour | Input new working hour |
+| Ex5 | Program doesn't show diagram as it should | Notify system administrator for bug |
 
 #### End result
 
-SA has successfully viewed changelogs
+L has successfully inputted required working hour.
 
 #### Use frequency
 
-SA views logs daily or weekly
+L inputs required working hour once and then doesn't use it.
+
+
 
 ### 4. Edit record - JM
+
+As a lecturer, I want to edit working hours record, because I missplaced information there.
+
+#### Diagram
+
+Actor: Lecturer ---> See working hours
+                ---> Notice a record with wrong information
+                ---> Edit record to correct information
+
+#### Author Juha-Matti Kokkonen
+
+* 26.10.2016 / V 0.1
+* Process: Edit incorrect working hours record
+
+#### Requirement
+
+* Lecturer (L) is logged in
+
+#### Use case description
+
+* L views working hours and detects incorrect record
+* L edits that record
+
+######## Blueprint diagram
+
+#### Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Notices record is correct when editing | Notify system administrator about bug |
+| Ex2 | Edit record doesn't save new data | Notify system administrator about bug |
+| Ex3 | Old record stays the same and new record pop ups | Notify system administrator about bug |
+| Ex4 | Working hours view doesn't update | Notify system administrator about bug |
+
+#### End result
+
+L has successfully edited a working hours record.
+
+#### Use frequency
+
+Everytime L submits incorrect working hours record
+
+<hr>
 
 ## Head of Teaching
 
