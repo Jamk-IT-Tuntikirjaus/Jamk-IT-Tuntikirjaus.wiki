@@ -53,6 +53,8 @@ SA views logs daily or weekly
 
 ## Lecturer
 
+![Lecturer use cases](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Lecturer.PNG)
+
 ### 1. Record working hours - Elli
 
 * use case
