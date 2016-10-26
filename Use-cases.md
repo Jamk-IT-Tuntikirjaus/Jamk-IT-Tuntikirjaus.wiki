@@ -67,6 +67,37 @@ SA views logs daily or weekly
 ## Head of Teaching
 
 ### 1. View summary - Simo
+As a head of teaching i check that everyone has done their hours.
+
+Diagram
+
+Actor:Head of teaching
+
+Author Simo Salonen
+
+* 26.10.2016 / V 0.1
+
+Pre information
+
+* Head of teaching (HOT) uses user interface
+
+Use case description
+
+* HOT checks own hours
+* HOT checks lecturers hours
+* HOT checks if someone is sick, and calls help
+
+Exceptions
+Code	Name	 	  What to do
+Ex1	Service is down	  Call administrator
+
+End result
+
+Everyones situation is checked and updated.
+
+Use frequency
+
+Every day when there is lessons
 
 ## System administrator
 
