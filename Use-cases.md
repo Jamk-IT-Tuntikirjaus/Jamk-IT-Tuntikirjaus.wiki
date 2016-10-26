@@ -127,9 +127,10 @@ Use case description
 * HOT checks lecturers hours
 * HOT checks if someone is sick, and calls help
 
-Exceptions
-Code	Name	 	  What to do
-Ex1	Service is down	  Call administrator
+#### Exceptions
+|Code | Name | What to do|
+| :--: | :--: | :--: |
+|Ex1 | Service is down | Call administrator 
 
 End result
 
