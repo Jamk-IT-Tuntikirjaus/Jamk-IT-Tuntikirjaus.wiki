@@ -2,6 +2,8 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 # Use Cases
 
+[Example use case](Example-use-case)
+
 ###Lecturer
 
 * [1. Record working hours](#1-record-working-hours)
@@ -19,8 +21,6 @@ Use cases that have come up from now in a nondefinitive arrangement
 * [2. View changelogs](#2-view-changelogs)
 * [3. Edit configurations](#3-edit-configurations)
 * [4. Full control](#4-full-control)
-
-[Example use case](Example-use-case)  
 
 <hr>
 
