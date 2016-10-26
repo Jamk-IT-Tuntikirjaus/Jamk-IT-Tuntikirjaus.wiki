@@ -35,7 +35,7 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 ### 2. View work done - Elli
 
-### 3. Set required working hours - JM
+### 3. Set required working hours
 
 As a lecturer, I want to set required working hours so I can see the progress in assingment.
 
@@ -81,7 +81,7 @@ L inputs required working hour once and then doesn't use it.
 
 
 
-### 4. Edit record - JM
+### 4. Edit record
 
 As a lecturer, I want to edit working hours record, because I missplaced information there.
 
@@ -129,7 +129,7 @@ Everytime L submits incorrect working hours record
 
 ## Head of Teaching
 
-### 1. View summary - Simo
+### 1. View summary
 As a head of teaching i check that everyone has done their hours.
 
 #### Diagram 
@@ -170,7 +170,7 @@ Every day when there is lessons
 
 ## System administrator
 
-### 1. Edit user groups - Simo
+### 1. Edit user groups
 As a system administror i check user groups are safe.
 
 #### Diagram
@@ -206,7 +206,7 @@ Everything is safe and world is saved.
 
 When user groups changed and sometimes check that program works and there is no criminals.
 
-### 2. View changelogs - Lauri
+### 2. View changelogs
 
 As a system administrator I want to view change logs to detect unusual activity in system
 
@@ -295,7 +295,7 @@ Whenever settings need to be changed or new users to be created.
 
 <hr>
 
-### 4. Full control - Eetu
+### 4. Full control
 
 As a System Admin, I need to have full control of the whole system.
 
