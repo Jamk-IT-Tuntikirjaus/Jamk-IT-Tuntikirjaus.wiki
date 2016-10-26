@@ -2,6 +2,23 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 # Use Cases
 
+###Lecturer
+
+* [1. Record working hours](#record-working-hours)
+* [2. View work done](#view-work-done)
+* [3. Set required working hours](#set-required-working-hours)
+* [4. Edit record](#edit-record)
+
+###Head of Teaching
+
+* [1. View summary](#view-summary)
+
+###System administrator
+
+* [1. Edit user groups](#edit-user-groups)
+* [2. View changelogs](#view-changelogs)
+* [3. Edit configurations](#edit-configurations)
+* [4. Full control](#full-control)
 
 [Example use case](Example-use-case)  
 
