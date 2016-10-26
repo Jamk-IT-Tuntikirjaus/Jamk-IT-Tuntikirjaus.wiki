@@ -109,19 +109,19 @@ SA views logs daily or weekly
 ### 1. View summary - Simo
 As a head of teaching i check that everyone has done their hours.
 
-Diagram
+####Diagram
 
 Actor:Head of teaching
 
-Author Simo Salonen
+#### Author Simo Salonen
 
 * 26.10.2016 / V 0.1
 
-Pre information
+#### Pre information
 
 * Head of teaching (HOT) uses user interface
 
-Use case description
+#### Use case description
 
 * HOT checks own hours
 * HOT checks lecturers hours
@@ -132,17 +132,50 @@ Use case description
 | :--: | :--: | :--: |
 |Ex1 | Service is down | Call administrator 
 
-End result
+#### End result
 
 Everyones situation is checked and updated.
 
-Use frequency
+#### Use frequency
 
 Every day when there is lessons
 
 ## System administrator
 
 ### 1. Edit user groups - Simo
+As a system administror i check user groups are safe.
+
+#### Diagram
+
+Actor:System administrator
+
+#### Author Simo Salonen
+
+* 26.10.2016 / V 0.1
+
+#### Pre information
+
+* System administrator (SA) is logged in and has rights to edit user groups
+
+#### Use case description
+
+* SA Groups can be like "games" or servers.
+* SA cheks that there is no criminals.
+* SA gives rights for everyone, which are truly needed.
+* If password or username is forgotten, SA helps
+
+#### Exceptions
+|Code | Name | What to do
+| :--: | :--: | :--: |
+Ex1 | Service is down | Call programmer which knows error
+
+#### End result
+
+Everything is safe and world is saved.
+
+#### Use frequency
+
+When user groups changed and sometimes check that program works and there is no criminals.
 
 ### 2. View changelogs - Lauri
 
