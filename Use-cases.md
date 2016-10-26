@@ -109,7 +109,10 @@ SA views logs daily or weekly
 ### 1. View summary - Simo
 As a head of teaching i check that everyone has done their hours.
 
-####Diagram
+#### Diagram 
+
+![](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/HOT.PNG)
+
 
 Actor:Head of teaching
 
