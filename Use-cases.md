@@ -149,6 +149,8 @@ Everyones situation is checked and updated.
 
 Every day when there is lessons
 
+<hr>
+
 ## System administrator
 
 ### 1. Edit user groups - Simo
