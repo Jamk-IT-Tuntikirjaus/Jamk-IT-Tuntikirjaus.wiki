@@ -93,9 +93,9 @@ Actor: Lecturer ---> Set requirement for working hours
 
 | Code | Name | What to do |
 | :---: | :---: | :---: |
-| Ex3 | Program doesn't accept required workhour | Notify system administrator for bug |
-| Ex4 | Program got a wrong required workhour | Input new working hour |
-| Ex5 | Program doesn't show diagram as it should | Notify system administrator for bug |
+| Ex1 | Program doesn't accept required workhour | Notify system administrator for bug |
+| Ex2 | Program got a wrong required workhour | Input new working hour |
+| Ex3 | Program doesn't show diagram as it should | Notify system administrator for bug |
 
 #### End result
 
