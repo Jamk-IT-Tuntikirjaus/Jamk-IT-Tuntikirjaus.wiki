@@ -155,6 +155,7 @@ Every day when there is lessons
 As a system administror i check user groups are safe.
 
 #### Diagram
+![](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/EUG.PNG)
 
 Actor:System administrator
 
