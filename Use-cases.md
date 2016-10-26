@@ -68,9 +68,10 @@ As a lecturer, I want to set required working hours so I can see the progress in
 
 #### Diagram
 
-Actor: Lecturer ---> Set requirement for working hours
-                ---> See working hours and required hours
-                ---> See difference of working hours and required working hours
+Actor: Lecturer
+---> Set requirement for working hours
+---> See working hours and required hours
+---> See difference of working hours and required working hours
 
 #### Author Juha-Matti Kokkonen
 
@@ -113,9 +114,10 @@ As a lecturer, I want to edit working hours record, because I missplaced informa
 
 #### Diagram
 
-Actor: Lecturer ---> See working hours
-                ---> Notice a record with wrong information
-                ---> Edit record to correct information
+Actor: Lecturer
+---> See working hours
+---> Notice a record with wrong information
+---> Edit record to correct information
 
 #### Author Juha-Matti Kokkonen
 
