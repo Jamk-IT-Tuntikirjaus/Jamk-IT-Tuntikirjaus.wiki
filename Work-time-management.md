@@ -15,7 +15,8 @@
 | 28.9 | 3h | Eka tapaaminen asiakkaan kanssa |
 | 10.10 | ½h | Tapaaminen D322B:ssä, kuikkimassa? |
 | 24.10 | 1h | Katselmointi |
-| Yhteensä | 4½h |
+| 3.11 | ½h | User manualin tekeminen |
+| Yhteensä | 5h |
 
 ## Elli
 
