@@ -1,4 +1,5 @@
 # User Manual
+*Note: This manual is still being written as not all functionalities have been fully planned and thus cannot be written in a detailed way yet.
 
 ## 1. Getting started
 To use this application you will need to have it installed on your server.
