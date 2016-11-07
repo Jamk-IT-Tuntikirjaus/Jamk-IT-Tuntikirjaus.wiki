@@ -16,6 +16,7 @@
 | 10.10 | ½h | Tapaaminen D322B:ssä, kuikkimassa? |
 | 24.10 | 1h | Katselmointi |
 | 3.11 | ½h | User manualin tekeminen |
+| 7.11 | 1h | Katselmointi |
 | Yhteensä | 5h |
 
 ## Elli
