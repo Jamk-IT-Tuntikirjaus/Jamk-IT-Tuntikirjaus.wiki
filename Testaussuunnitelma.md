@@ -55,7 +55,7 @@ olla eri versioita, uusia ja vanhoja.
 
 #### Lähteet
 
-Wikiapedia : Ohjelmiston testaaminenn
+Wikiapedia : Ohjelmiston testaaminen
 
 
 
