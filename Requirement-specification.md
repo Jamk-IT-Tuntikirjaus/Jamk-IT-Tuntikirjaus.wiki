@@ -75,20 +75,23 @@ Client : Niilo Kuokkanen, Niilo.kuokkanen@jamk.fi
 Software sub-sections/blocks
 
   * Database
-  * PHP/HTML
-  * Business Logic
-  * UI
+  
+  
 
 ## The most important features
 
-  * The most important features: Databas
+  * The most important features: Database
   * The essential features: Database 
 
 ### Feature 1
 
-
+* Code
 
 ### Feature 2
+* Database
+
+### Feature 3
+* Documents
 
 Database
   * Description: 
@@ -184,30 +187,20 @@ Risk Factor (R) (V*P = R)
   * How to read the tables: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 ## Technologies used on the project
-
-  * Trello
-  * Ganntter
   * Github
   * Slack
   * Whatsapp
-  * Circle CI
-  * Heroku
-  * Doorbell
-  * Commonkey
-  * Zapier
-  * PHP 5.3
+
 
 # User interface prototype
 
 
 ### Prototype introduction
 
-   * [FluidUI mockup](https://www.fluidui.com/editor/live/preview/p_fIQE7dpBAkkh3TOQBeByyqNViIChAl0E.1455521312492)
-   * Mockup made with fluidUI. Presents basic idea of the game visually.
-
+   *
 ##  Publishing plan and prioritizing
 
-* [Gannt Chart](https://drive.google.com/folderview?id=0B2lyrNivVw3rVDR3OWRuTVh1ckU&usp=sharing)
+* 
 
 Functionality and implementation order
 
