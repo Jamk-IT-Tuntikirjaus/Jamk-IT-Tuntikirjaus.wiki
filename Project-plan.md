@@ -1,33 +1,30 @@
-#Introduction
+# Introduction
 
 
 
-#Project organization
+# Project organization
 Project organization consist of JAMK University of Applied Sciences IT institute, students, project team instructors and client’s representative.
 
-###Project manager
+### Project manager
 * 	Planning of the contents of the project and reporting to the client
 * 	Respondent of the usage of the deliverers resources
 * 	Conclude project and monitor risks
 * 	Communication in project team
 
-###Database manager
-*  Planning of the contents of the database
-*  Attend database meetings and pass on made decisions
-
-###Secretary
+### Secretary
 * 	Taking notes from all the meetings between the project team, supervisors and client
 *	Work hour management
 
-###Project team
+### Project team
 * 	Complete tasks of the project according to project plan
 * 	Member of the project team is in charge of tasks assigned to him according to qualitatively and consecutive goals
 * 	Member of the project team reports to project manager about his tasks.
 
 
-###Supervisors
+### Supervisors
 Supervisors are representatives of the JAMK’s University of Applied Sciences and are responsible for the class the team members attend when working on project. Supervisors have access to all documentation and are available to consult when questions arise about the project or its content. Supervisors have no decision making rights, but can take part in the process and suggest ideas.
-Executive committee
+
+### Executive committee
 Executive committee consists of members of the project team (at least manager or team member appointed by the manager), supervisors and client. Other people e.g. experts can be called for the executive committee meetings. 
 
 Parties of the organization|	Role
@@ -40,12 +37,12 @@ Ellinoora Aurasmaa| Secretary, developer
 Rintamäki Marko|	Supervisor
 Salmikangas Esa|	Client
 
-#Process of decision making
+# Process of decision making
 
 After initial meeting requirements specification is created which is signed as a part of project plan. Requirements specification displays all features, which are agreed to implement to final product. Decisions inside project team are discussed together and made by project manager.
 
 
-#Main sections of the project
+# Main sections of the project
 
 Main sections of the project|	Schedule
 --- | ---
@@ -60,24 +57,24 @@ Testing phase 2 and finalization|week 16 (sprint 14)
 Delivery of the product to the customer|week 17(sprint 15)
 -->
 
-#Administrative aspects of the project
+# Administrative aspects of the project
 
-###Budget of the project
+### Budget of the project
 There is no monetary budget for the project right now.
 
-###Risk management
+### Risk management
 Risks that can obstruct success of the project has been described in risk plan. Risk plan also describes how to react when a risk occurs and who is in charge.
 
-###Quality control
+### Quality control
 Documentation models used in the project are described in the communication plan. Project is coded on TypeScript and deployed from Github to CircleCI platform and from there to Heroku platform.
 
-###Permissions
+### Permissions
 Rights of all parties has been declared in the project agreement.
 
-###Communication and progress tracking
+### Communication and progress tracking
 Communication methods inside project team and between project team, supervisors and client are described in communication plan.
 
-###Additional documentation
+### Additional documentation
 In addition to project plan there is other documents created to fit more exact parts of the project.
 * 	Communication plan
 * 	Documentation plan
@@ -93,10 +90,10 @@ In addition to project plan there is other documents created to fit more exact p
 Recording of the documentation
 All documentation and source code is made available during and after the project on project teams GitHub page.
 
-#End of the project
+# End of the project
 Final product is delivered to client next spring and the project. The platform that is used to deploy the product is discussed with supervisors before delivery to the client. All documentation is made available through GitHub wikipage. Project is officially terminated spring 2017 with ending seminar, where all parties of the organization attend.
 
-#Link to additional material and documentation 
+# Link to additional material and documentation 
 
 [Github page of the project](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki)
 
@@ -117,5 +114,6 @@ Final product is delivered to client next spring and the project. The platform t
 [Technical documentation](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki/Technical-documentation)
 
 [Project Mockup model]()
+
 
 
