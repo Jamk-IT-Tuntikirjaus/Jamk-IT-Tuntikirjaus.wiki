@@ -35,32 +35,18 @@ This document is owned by JAMK University of Applied Sciences.
 
 | Waypoint | Begins | Ends | Sprint | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Course introduction, dividing the class to working groups | 11.1.2016 | 17.1.2016 | S0 |
-| Setting up the the tools for the project, translating documents | 18.1.2016 | 24.1.2016 | S1 |
-| More translation work, customer Q&A  | 25.1.2016 | 31.1.2016 | S2 |
-| Mockup sketch, more documentation (project plan, communication plan etc.), database planning  | 1.2.2016 | 6.2.2016 | S3 |
-| Mockup implementation, requirement specs, project plan and contract  | 7.2.2016 | 14.2.2016 | S4 |
-| Presenting the mockup, collecting feedback for evaluation, preview of the documentation | 15.2.2016 | 21.2.2016 | S5 |
-| Ratifying the contracts and plans (signing the contract with the client), production begins | 22.2.2016 | 28.2.2016 | S6 |
-| Fixing the contract if necessary, working on the project  | 29.2.2016 | 6.3.2016 | S7 |
-| Inviting the client to a meeting, working on the project  | 7.3.2016 | 13.3.2016 | S8 |
-| Executive committee meeting with the client, working of the project  | 14.3.2016 | 20.3.2016 | S9|
-| Working on the project | 21.3.2016 | 27.3.2016 | S10 |
-| Demos and collecting feedback, working on the project  | 28.3.2016 | 3.4.2016 | S11 |
-| Fixing, testing, working on the project  | 4.4.2016 | 10.4.2016 | S12 |
-| Fixing, testing, working on the project  | 11.4.2016 | 17.4.2016 | S13 |
-| Finishing the project and presentation of the project  | 18.4.2016 | 24.4.2016 | S14 |
-| Project presentation, handing the final reports  | 25.4.2016 | 25.4.2016 | S15 |
+|Documents| Week 43 | week 46| S0 |
+
+
 
 For more:
-* [Gannt Chart] (https://drive.google.com/folderview?id=0B2lyrNivVw3rVDR3OWRuTVh1ckU&usp=sharing)
-* [Sprint backlog] (https://github.com/JAMK-IT/IIZP2010-system-project/wiki/sprint-backlog)
+* -----
 
 ## Known stakeholders and customers of the service
 
 ### Stakeholders
 
-Supervisors :
+Supervisors : 
 
 * Marko ”NarsuMan” Rintamäki, marko.rintamaki@jamk.fi
 * Esa Salmikangas, esa.salmikangas@jamk.fi
