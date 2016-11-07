@@ -17,7 +17,7 @@
 | 24.10 | 1h | Katselmointi |
 | 3.11 | ½h | User manualin tekeminen |
 | 7.11 | 1h | Katselmointi |
-| Yhteensä | 5h |
+| Yhteensä | 6h |
 
 ## Elli
 
