@@ -26,7 +26,11 @@
 | 5.10 | 2h | Tapaaminen asiakkaan kanssa D322B |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
-| Yhteensä | 8h |
+| 7.11| 1h | Katselmointi |
+| 7.11| 1h | Vaatimusmäärittely |
+
+
+| Yhteensä | 10h |
 
 ## Juha-Matti
 
