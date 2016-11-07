@@ -28,8 +28,6 @@
 | 24.10 | 1½h | Katselmointi |
 | 7.11| 1h | Katselmointi |
 | 7.11| 1h | Vaatimusmäärittely |
-
-
 | Yhteensä | 10h |
 
 ## Juha-Matti
