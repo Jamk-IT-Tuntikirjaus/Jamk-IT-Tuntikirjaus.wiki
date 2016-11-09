@@ -39,8 +39,8 @@
 | 5.10 | 2h | Tapaaminen asiakkaan kanssa D322B |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
-| 26.10 | 2h | Use case jutut |
-| Yhteensä | 10h |
+| 26.10 | 3h | Use case jutut |
+| Yhteensä | 11h |
 
 ## Lauri
 
@@ -61,5 +61,7 @@
 | 28.9 | 3h | Eka tapaaminen asiakkaan kanssa |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
-| Yhteensä | 6h |
+| 2.11 | 2h | Testaussuunnitelma aloitettu |
+| 26.10 | 3h | Use caset |
+| Yhteensä | 11h |
 
