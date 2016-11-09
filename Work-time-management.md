@@ -30,7 +30,8 @@
 | 24.10 | 1½h | Katselmointi |
 | 7.11| 1h | Katselmointi |
 | 7.11| 1h | Vaatimusmäärittely |
-| Yhteensä | 10h |
+| 9.11 | 1h | Mapas tapaaminen |
+| Yhteensä | 11h |
 
 ## Juha-Matti
 
@@ -41,7 +42,8 @@
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
 | 26.10 | 3h | Use case jutut |
-| Yhteensä | 11h |
+| 9.11 | 1h | Mapas tapaaminen |
+| Yhteensä | 12h |
 
 ## Lauri
 
@@ -64,5 +66,6 @@
 | 24.10 | 1½h | Katselmointi |
 | 2.11 | 2h | Testaussuunnitelma aloitettu |
 | 26.10 | 3h | Use caset |
-| Yhteensä | 11h |
+| 9.11 | 1h | Mapas tapaaminen |
+| Yhteensä | 12h |
 
