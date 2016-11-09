@@ -276,9 +276,6 @@ Actor: system administrator
 
 #### Blueprint diagram
 
-![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
-
-
 #### Exceptions
 
 | Code | Name | What to do |
@@ -320,9 +317,6 @@ Actor: system administrator
 * System admin makes changes that he deems necessary.
 
 #### Blueprint diagram
-
-![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
-
 
 #### Exceptions
 
