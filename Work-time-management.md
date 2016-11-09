@@ -39,6 +39,7 @@
 | 5.10 | 2h | Tapaaminen asiakkaan kanssa D322B |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
+| 26.10 | 2h | Use case jutut |
 | Yhteensä | 8h |
 
 ## Lauri
