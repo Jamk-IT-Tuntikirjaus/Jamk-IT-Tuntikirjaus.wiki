@@ -18,7 +18,7 @@
 | 3.11 | ½h | User manualin pohjan tekeminen |
 | 7.11 | 1h | Katselmointi |
 | 9.11 | 1h | Tapaaminen ja riskien järjestelyä |
-| Yhteensä | 6h |
+| Yhteensä | 7h |
 
 ## Elli
 
