@@ -16,9 +16,9 @@
 | 10.10 | ½h | Tapaaminen D322B:ssä, kuikkimassa? |
 | 24.10 | 1h | Katselmointi ja use casejen tekemistä |
 | 3.11 | ½h | User manualin pohjan tekeminen |
-| 7.11 | 1h | Katselmointi |
+| 7.11 | 1½h | Katselmointi |
 | 9.11 | 1h | Tapaaminen ja riskien järjestelyä |
-| Yhteensä | 7h |
+| Yhteensä | 7½h |
 
 ## Elli
 
