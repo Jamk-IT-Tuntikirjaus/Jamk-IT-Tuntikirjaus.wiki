@@ -49,7 +49,9 @@
 | 5.10 | 2h | Tapaaminen asiakkaan kanssa D322B |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
-| Yhteensä | 8h |
+| 4.11 | 1h | project plan |
+| 7.11 | 2h | Tilannekatsaus ja tiimin yhteisen maalin etsiminen |
+| Yhteensä | 11h |
 
 ## Simo
 
