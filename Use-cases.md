@@ -256,7 +256,7 @@ As a System Admin, I need to be able to edit system configurations.
 
 #### Diagram
 
-![Configuration UML](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Configs.png)
+![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Sys_Admin_Configs.png)
 
 Actor: system administrator
 
@@ -298,7 +298,7 @@ As a System Admin, I need to have full control of the whole system.
 
 #### Diagram
 
-![Configuration UML](/blob/master/Sys_Admin_Full_Control.png)
+![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Sys_Admin_Full_Control.png)
 
 Actor: system administrator
 
