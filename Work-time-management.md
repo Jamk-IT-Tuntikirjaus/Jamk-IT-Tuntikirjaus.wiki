@@ -55,7 +55,8 @@
 | 24.10 | 1½h | Katselmointi |
 | 4.11 | 1h | project plan |
 | 7.11 | 2h | Tilannekatsaus ja tiimin yhteisen maalin etsiminen |
-| Yhteensä | 11h |
+| 9.11 | 2h | project plan ja dokumenttien läpikäyntiä |
+| Yhteensä | 13h |
 
 ## Simo
 
