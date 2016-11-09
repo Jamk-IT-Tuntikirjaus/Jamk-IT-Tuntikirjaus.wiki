@@ -50,5 +50,5 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 | Lähdekoodi | - | | | ? |
 | Tekninendokumentaatio (Arkkitehtuuri + toiminnallinenmäärittely) | Katselmointi ennen 1.12.2016 | | | Juha-Matti |
 | Käyttöohje | Katselmointi ennen 1.12.2016 | | | Eetu |
-| Oppimispäiväkirja | - |  | | Yksilöittäin? |
+| Oppimispäiväkirja | - |  | | Yksilöittäin |
 
