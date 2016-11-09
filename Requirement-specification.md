@@ -109,18 +109,15 @@ User story | Actor |
 | RISK ID |	DESCRIPTION | CONSEQUENCES | SE(V)ERITY | (P)ROBABILITY | (R)ISK FACTOR | WHO'S RESPONSIBLE? | SOLUTION |
 |:----|:----|:----|:----|:----|:----|:----|:----|
 | RISK01 | A member can't fulfill his duties on time | Sprint is delayed | V4 | P3 | R12 | Team Manager | Finish the previous tasks before the next sprint |
-| RISK02 | Labranet is using too low PHP version | Can't test all functions | V3 | P4 | R12 | All | Functions that PHP 5.3 does not support must be coded and tested somewhere else |
-| RISK03 | Project group can't share work tasks. | The project is delayed significantly | V5 | P2 | R10 | Project manager | 	Try to exploit the best aspects of the group members |
-| RISK04 | Timeschedule plannings are insufficient | Product is not finished on given delivery date | V3 | P3 | R9 | Team Member | Spread the work tasks evenly |
-| RISK05 | A group member gets ill | The project is delayed | V3 | P3 | R9 | All | Try to patch the ill persons contribution |
-| RISK06 | Workstation breaks | Can't work | V3 | P3 | R9 | Group Member | All work must have backups |
-| RISK07 | Customer don't have time to meet | Problems to understand client | V4 | P2 | R8 | - | Try to get a meeting soon as possible |
-| RISK08 | Customer disappears | The funding ends | V5 | P1 | R5 | Project manager | Actively try to have contact with the customer |
-| RISK09 | A group member disappears | The project is delayed | V4 | P1 | R4 | All | Keep the rest of the group functional |
-| RISK10 | Group doesn't understand what the client wants | Finished product doesn't match the client's expectations | V3 | P4 | R12| Project manager | Find out what has been understood correctly and start building on that |
-
-
-
+| RISK02 | Group doesn't understand what the client wants | Finished product doesn't match the client's expectations | V3 | P4 | R12| Project manager | Find out what has been understood correctly and start building on that |
+| RISK03 | Labranet is using too low PHP version | Can't test all functions | V3 | P4 | R12 | All | Functions that PHP 5.3 does not support must be coded and tested somewhere else |
+| RISK04 | Project group can't share work tasks. | The project is delayed significantly | V5 | P2 | R10 | Project manager | 	Try to exploit the best aspects of the group members |
+| RISK05 | Timeschedule plannings are insufficient | Product is not finished on given delivery date | V3 | P3 | R9 | Team Member | Spread the work tasks evenly |
+| RISK06 | A group member gets ill | The project is delayed | V3 | P3 | R9 | All | Try to patch the ill persons contribution |
+| RISK07 | Workstation breaks | Can't work | V3 | P3 | R9 | Group Member | All work must have backups |
+| RISK08 | Customer don't have time to meet | Problems to understand client | V4 | P2 | R8 | - | Try to get a meeting soon as possible |
+| RISK09 | Customer disappears | The funding ends | V5 | P1 | R5 | Project manager | Actively try to have contact with the customer |
+| RISK10 | A group member disappears | The project is delayed | V4 | P1 | R4 | All | Keep the rest of the group functional |
 
 
 | Severity | Description |
