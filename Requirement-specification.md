@@ -5,7 +5,7 @@ This document is a "living"-document, which is updated regularly. The structure 
 
 ## Service/software requirement specification
 
-Document version number 1.3 (Final) 25.4.2016
+Document version number 0.1 9.11.2016
 
 ### Material classification
 
