@@ -8,9 +8,9 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 | Aihe | Aloitettu | Tehty | pvm:t tänne kannssa |  
 |:-:|:-:|:-:|  
-| Dokumentaatio | 👍 | 👎 |
-| Use case | 👍 | 👎 |
-| Vaatimusmäärittely | 👍 | 👎 |
+| Dokumentaatio | 👍 | 👎 |  
+| Use case | 👍 | 👎 |  
+| Vaatimusmäärittely | 👍 | 👎 |  
 
 ## Edistymisiä
 
