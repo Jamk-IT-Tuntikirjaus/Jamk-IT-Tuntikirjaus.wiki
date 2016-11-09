@@ -13,8 +13,7 @@ kun se on valmis saattaa ilmetä virhe, jota ei löytynyt, kun sitä vielä teht
 Ohjelmassa kannattaa koodauksen aikana tehdä testejä, jos tulee vaikka virhe tai testata voiko tulla virhe. Ohjelmiston testaukseen
 on erilaisia työkaluja, kuten testlink ja automaatiotestaus työkaluja kuten c sharpissa (c#). Osa työkaluista on ilmaisia osa
 maksullisia, joten edessä on valtava viidakko, jos haluaa löytää hyvän ja ilmaisen työkalun. Itse ajattelin kokeilla Unity
-ohjelmaa, joka on pelimoottori, mutta siinä pitäisi olla myös testaustyökalu. Unity toimii c sharpissa (c#). Unitysta on ilmainen
-kevytversio.
+ohjelmaa, joka on pelimoottori, mutta siinä pitäisi olla myös testaustyökalu. Unity toimii c sharpissa (c#). Unitysta on ilmainen kevytversio.Itseasiassa Visual studiossa on oman unit testing ja Unity pelimoottoria ei tarvitse.
 
 Työelämässä yksikin työ on testataohjelmat. Jonkun funktion voi testata läpi eri arvoilla. Tätä sanotaan dynaamiseksi testaukseksi
 ja se suoritetaan esim. silloin kun ohjelma näyttäisi olevan valmis. Testatessa kannattaa testata tärkeimmän
