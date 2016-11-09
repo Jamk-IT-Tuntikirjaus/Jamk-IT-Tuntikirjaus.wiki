@@ -298,7 +298,7 @@ As a System Admin, I need to have full control of the whole system.
 
 #### Diagram
 
-![Configuration UML](http://student.labranet.jamk.fi/~H3667/Sys_Admin_Full_Control.png)
+![Configuration UML](/blob/master/Sys_Admin_Full_Control.png)
 
 Actor: system administrator
 
