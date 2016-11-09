@@ -6,11 +6,11 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 # Tiimin yleistilanne
 
-| Aihe | Aloitettu | Tehty | Edistyy | 
-|:-:|:-:|:-:|:-:|
-| Dokumentaatio | 28.9 | - | 👍 |
-| Use case | 24.10 | - | 👍 |
-| Vaatimusmäärittely | 24.10 | - | 👍 |
+| Aihe | Aloitettu | Tehty | Edistyy | Muuta |
+|:-:|:-:|:-:|:-:|:-:|
+| Dokumentaatio | 28.9 | - | 👍 | - |
+| Use case | 24.10 | - | 👍 | - |
+| Vaatimusmäärittely | 24.10 | - | 👍 | - |
 
 ## Edistymisiä
 
