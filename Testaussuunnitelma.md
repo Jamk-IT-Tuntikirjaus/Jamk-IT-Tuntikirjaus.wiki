@@ -52,6 +52,10 @@ raportoinnissa tuotetaan kaaviot, raportit ja se voidaanko ohjelmisto julkaista.
 mitä ja milloin virheille tehdään. Regressiotestauksessa kokeillaan miten eri komponentit toimivat keskenää, jolloin komponenteista voi 
 olla eri versioita, uusia ja vanhoja.
 
+#### Tuntikirjaus - aikavelhot
+
+Ensimmäiseksi voisi testata koodin alkua, mutta toki voi käyttää mielikuvitusta ja arvioida tulevaisuutta. Tärkein testattava voisi olla opettajan kirjaantuminen, käyttäjätunnus ja salasana. Graafista käyttöliittymää voisi testata sekä varsinaista koodia, pikkuhiljaa työn alkaessa. Kaikki ryhmän jäsenet voivat osallistua omien tai muiden osien testaukseen, mutta voitaisiin nimetä myös testaajahenkilö. Kun testaajia on monta löytyvät virheet helpommin, koska ihmisillä on eri näkökulma. Tosin testaaja voi olla harjaantunut ja löytää enemmän virheitä, kuin toiset.
+
 #### Lähteet
 
 Wikiapedia : Ohjelmiston testaaminen
