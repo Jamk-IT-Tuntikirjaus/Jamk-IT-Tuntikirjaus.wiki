@@ -54,7 +54,9 @@ olla eri versioita, uusia ja vanhoja.
 
 #### Tuntikirjaus - aikavelhot
 
-Ensimmäiseksi voisi testata koodin alkua, mutta toki voi käyttää mielikuvitusta ja arvioida tulevaisuutta. Tärkein testattava voisi olla opettajan kirjaantuminen, käyttäjätunnus ja salasana. Graafista käyttöliittymää voisi testata sekä varsinaista koodia, pikkuhiljaa työn alkaessa. Kaikki ryhmän jäsenet voivat osallistua omien tai muiden osien testaukseen, mutta voitaisiin nimetä myös testaajahenkilö. Kun testaajia on monta löytyvät virheet helpommin, koska ihmisillä on eri näkökulma. Tosin testaaja voi olla harjaantunut ja löytää enemmän virheitä, kuin toiset.
+Ensimmäiseksi voisi testata koodin alkua, mutta toki voi käyttää mielikuvitusta ja arvioida tulevaisuutta. Tärkein testattava voisi olla opettajan kirjaantuminen, käyttäjätunnus ja salasana. Graafista käyttöliittymää voisi testata sekä varsinaista koodia, pikkuhiljaa työn alkaessa. Kaikki ryhmän jäsenet voivat osallistua omien tai muiden osien testaukseen, mutta voitaisiin nimetä myös testaajahenkilö. Kun testaajia on monta löytyvät virheet helpommin, koska ihmisillä on eri näkökulma. Tosin testaaja voi olla harjaantunut (esim. omia virheitä korjatessaan) ja löytää enemmän virheitä, kuin toiset.
+
+Ohjelmassa esim. pitää tarkistaa, syötetäänkö tuntien määrä lukuina, ettei sekaantuisi kirjaimia. Tärkein testatattava on kuitenkin tietoturvallisuus. Toisaalta on hyvä, että myös käyttöliittymä ja koodi on tarpeeksi eheää. Tietokannat kannattaa tehdä huolella ja onkin luonnollista tarkistaa esim. json- tai xmltiedostojen (jos näitä käytetään) sisältö ajoittain, vaikka ne ovatkin palvelimella. Testaussuunnittelu ja suunnittelu yleensä onkin tulevaisuuden kuvittelua mielikuvituksella.
 
 #### Lähteet
 
