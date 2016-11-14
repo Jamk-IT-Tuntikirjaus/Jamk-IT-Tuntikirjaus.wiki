@@ -58,6 +58,8 @@ Ensimmäiseksi voisi testata koodin alkua, mutta toki voi käyttää mielikuvitu
 
 Ohjelmassa esim. pitää tarkistaa, syötetäänkö tuntien määrä lukuina, ettei sekaantuisi kirjaimia. Tärkein testatattava on kuitenkin tietoturvallisuus. Toisaalta on hyvä, että myös käyttöliittymä ja koodi on tarpeeksi eheää. Tietokannat kannattaa tehdä huolella ja onkin luonnollista tarkistaa esim. json- tai xmltiedostojen (jos näitä käytetään) sisältö ajoittain, vaikka ne ovatkin palvelimella. Testaussuunnittelu ja suunnittelu yleensä onkin tulevaisuuden kuvittelua mielikuvituksella.
 
+Myös työnantaja, tässä tapauksessa opettaja voi osallistua testaukseen.
+
 #### Lähteet
 
 Wikiapedia : Ohjelmiston testaaminen
