@@ -43,7 +43,8 @@
 | 24.10 | 1½h | Katselmointi |
 | 26.10 | 3h | Use case jutut |
 | 9.11 | 1h | Mapas tapaaminen |
-| Yhteensä | 12h |
+| 22.11 | 2h | Technical Documentation |
+| Yhteensä | 14h |
 
 ## Lauri
 
