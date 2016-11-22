@@ -1,4 +1,4 @@
-In this document we have used a custom layout that is in [this page](Technical documentation layout)
+In this document we have used a custom layout that is described more in [this page](Technical documentation layout)
 
 #1. Introduction
 
