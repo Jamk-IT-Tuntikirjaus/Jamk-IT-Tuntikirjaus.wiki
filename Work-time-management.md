@@ -18,7 +18,8 @@
 | 3.11 | ½h | User manualin pohjan tekeminen |
 | 7.11 | 1½h | Katselmointi |
 | 9.11 | 1h | Tapaaminen ja riskien järjestelyä |
-| Yhteensä | 7½h |
+| 23.11 | 5h | MAPAS, Angular2, virtuaalikone jne. |
+| Yhteensä | 12½h |
 
 ## Elli
 
@@ -73,4 +74,3 @@
 | 26.10 | 3h | Use caset |
 | 9.11 | 1h | Mapas tapaaminen |
 | Yhteensä | 12h |
-
