@@ -57,7 +57,10 @@
 | 4.11 | 1h | project plan |
 | 7.11 | 2h | Tilannekatsaus ja tiimin yhteisen maalin etsiminen |
 | 9.11 | 2h | project plan ja dokumenttien läpikäyntiä |
-| Yhteensä | 13h |
+| 13.11 | 3h | Tilannekatsaus tiimissä ja asiakkaan kanssa |
+| 22.11 | ½h | Leader tapaaminen |
+| 23.11 | 5h | Virtuaalikoneen pystytys, angular2, docker jne. asennus ja testiajo |
+| Yhteensä | 22h |
 
 ## Simo
 
