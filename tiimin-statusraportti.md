@@ -11,6 +11,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 | Dokumentaatio | 28.9 | - | 👍 |
 | Use case | 24.10 | - | 👍 |
 | Vaatimusmäärittely | 24.10 | - | 👍 |
+| Tekninen dokumentaatio | 22.11 | - | 👍 |
 
 ## Edistymisiä
 
