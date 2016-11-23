@@ -46,7 +46,7 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksyi | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Esiprojektisuunnitelma | Katselmointi ennen 1.12.2016 | 24.10.2016 | Tiimi(-Eetu) | Lauri |
+| Esiprojektisuunnitelma | Valmis katselmointiin | 24.10.2016 | Tiimi(-Eetu) | Lauri |
 | Esivaatimusmäärittely | Katselmointi ennen 1.12.2016 | 24.10.2016 | Tiimi(-Eetu) | Elli |
 | Projektisuunnitelma   |  | | | Lauri |
 | Vaatimusmäärittely | - | | | Elli |
