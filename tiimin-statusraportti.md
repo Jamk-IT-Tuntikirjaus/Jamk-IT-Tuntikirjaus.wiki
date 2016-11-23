@@ -1,6 +1,6 @@
 ### Statusraportti
 
-Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. 
+Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut.
 Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
 
 
@@ -14,15 +14,19 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ## Edistymisiä
 
-* Onko onnistumisia
+* Dokumentit hyvällä mallilla
+* Angular2 webpack boilerplate kokeilussa (mahdollistaa suoran docker imagen leipomisen)
 
 ## Ongelmia
 
-* Onko ongelmia
+* Saada CI ketju kuntoon. Github/Gitlab(konttien jako?) -> CircleCI -> Heroku -> ???
+* Huono end to end näkyvyys ketjulla
+* Tarvitaan deployment plan
+* Sopivan ajan löytäminen Esan kanssa vaikeata
 
 ## Esteitä
 
-*Totaalisia esteitä
+* Totaalisia esteitä
 
 # Katselmoinnit
 
@@ -34,7 +38,7 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 | Työskentelytilat | D322B | 10.10.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
 | Työkalut ja koneet | Projektitilan tietokoneilla | | Ohjaaja + Tiimi | |
 | Versiohallinta + lähdekoodi | Github | | |
-| Tehtävien hallinta | Yhessä sovitaan | | |
+| Tehtävien hallinta | Yhdessä sovitaan | | |
 | Kommunikaatio toimeksiantalle | Slack | | |
 
 
@@ -51,4 +55,3 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 | Tekninendokumentaatio (Arkkitehtuuri + toiminnallinenmäärittely) | Katselmointi ennen 1.12.2016 | | | Juha-Matti |
 | Käyttöohje | Katselmointi ennen 1.12.2016 | | | Eetu |
 | Oppimispäiväkirja | - |  | | Yksilöittäin |
-

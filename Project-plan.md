@@ -10,8 +10,8 @@ Project organization consist of JAMK University of Applied Sciences IT institute
 * 	Communication in project team
 
 ### Secretary
-* 	Taking notes from all the meetings between the project team, supervisors and client
-*	Work hour management
+*  Taking notes from all the meetings between the project team, supervisors and client
+*	 Work hour management
 
 ### Project team
 * 	Complete tasks of the project according to project plan
@@ -27,7 +27,7 @@ Mäkinen Lauri|	Project manager, developer
 Manninen Eetu|	Developer
 Kokkonen Juha-Matti|	Developer
 Salonen Simo| Developer
-Ellinoora Aurasmaa| Secretary, developer 
+Ellinoora Aurasmaa| Secretary, developer
 Rintamäki Marko|	Supervisor
 Salmikangas Esa|	Client
 
@@ -45,7 +45,7 @@ There is no monetary budget for the project right now.
 Risks that can obstruct success of the project has been described in risk plan. Risk plan also describes how to react when a risk occurs and who is in charge.
 
 ### Quality control
-Documentation models used in the project are described in the communication plan. Project is coded on TypeScript and deployed from Github to CircleCI platform and from there to Heroku platform.
+Documentation models used in the project are described in the communication plan. Project is coded in TypeScript and deployed from Github master branch to Docker image
 
 ### Permissions
 Rights of all parties has been declared in the project agreement.
@@ -55,22 +55,22 @@ Communication methods inside project team and between project team, supervisors 
 
 ### Additional documentation
 In addition to project plan there is other documents created to fit more exact parts of the project.
-* 	Communication plan
-* 	Project contract
-* 	Risk management plan
-* 	Requirements specification
+* Communication plan
+* Project contract
+* Risk management plan
+*	Requirements specification
 *	Testing plan
-* 	Project status table
-* 	Working time management table
-* 	Project group demonstration
+* Project status table
+* Working time management table
+* Project group demonstration
 
 ### Recording of the documentation
 All documentation and source code is made available during and after the project on project teams GitHub page.
 
 # End of the project
-Final product is delivered to client the end of March 2017. The platform that is used to deploy the product is discussed with supervisors before delivery to the client. All documentation is made available through GitHub wikipage. Project is officially terminated in the end of March 2017 with ending seminar, where all parties of the organization attend.
+Final product is delivered to client in the end of March 2017. The platform that is used to deploy the product is discussed with supervisors before delivery to the client. All documentation is made available through GitHub wikipage. Project is officially terminated in the end of March 2017 with ending seminar, where all parties of the organization attend.
 
-# Link to additional material and documentation 
+# Link to additional material and documentation
 
 [Github page of the project](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki)
 
