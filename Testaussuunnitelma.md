@@ -1,71 +1,23 @@
-## Testaussuunnitelma				
-Tekijä : Simo Samuli Salonen
+Testing plan
 
-Testaus kannatta pitää mielessä tai alitajunnassa jo projektin alussa. Kiirettä silloin ei vielä ehkä niin ole.
-Bugeja kannattaa etsiä semmoisista paikoista, joista on epävarma, kohta on monimutkainen tai muuten vain epäilyttää.
-Tietenkin kannnattaa käyttää myös testlink ohjelmaa jos osaa. Joulua ennen tutustuaan vielä testauskurssilla automaatiotestaukseen,
- jota tämän kirjoitusajankohtana ei vielä ole.
-
-Virheiden etsiminen voi olla tosi ikävää, vaikka kuinka koittaisi rajata ongelmaa osaongelmiin. On ikävää, jos ohjelmasta löytyy 
-reikä juuri kun se olisi valmistumassa. Sen takia ohjelmissa pitää olla virheen tunnistus tai tarkistus, jotta jos ohjelmaa ajetaan 
-kun se on valmis saattaa ilmetä virhe, jota ei löytynyt, kun sitä vielä tehtiin.
-
-Ohjelmassa kannattaa koodauksen aikana tehdä testejä, jos tulee vaikka virhe tai testata voiko tulla virhe. Ohjelmiston testaukseen
-on erilaisia työkaluja, kuten testlink ja automaatiotestaus työkaluja kuten c sharpissa (c#). Osa työkaluista on ilmaisia osa
-maksullisia, joten edessä on valtava viidakko, jos haluaa löytää hyvän ja ilmaisen työkalun. Itse ajattelin kokeilla Unity
-ohjelmaa, joka on pelimoottori, mutta siinä pitäisi olla myös testaustyökalu. Unity toimii c sharpissa (c#). Unitysta on ilmainen kevytversio.Itseasiassa Visual studiossa on oman unit testing ja Unity pelimoottoria ei tarvitse.
-
-Työelämässä yksikin työ on testataohjelmat. Jonkun funktion voi testata läpi eri arvoilla. Tätä sanotaan dynaamiseksi testaukseksi
-ja se suoritetaan esim. silloin kun ohjelma näyttäisi olevan valmis. Testatessa kannattaa testata tärkeimmän
-priotieetin (tärkein ohjelman osa) testit ensin. Jos koodi ei joskus ala toimimaan, ei kannata hakata päätään seinään, vaan pyytää
-apua. Kysymys onkin, että onko koko suunnitelma edes mahdollinen. Testauksella saadaan selville missä ympäristössä ohjelma toimii,
-sen sijaan, että saataisiin selville, että se toimii kaikissa ympäristöissä. Kun ohjelma siirretään ympäristöstä toiseen saattaa
-ilmetä vikoja. Jotkut viat eivät johdu koodista, vaan ovat inhimillisiä. Yhteensopivuus toisten ohjelmien tai käyttöjärjestelmien
-kanssa voi olla ongelma. Tätä ilmenee esim. kun käyttöjärjestelmään tai johonkin ohjelmaan tulee uusi versio.
-
-Alphatestaus on ensimmäinen testaus. Betatestauksessa ohjelma julkaistaan rajatulle joukolle tai kaikille ja se sisältää vain vähän bugea.
-Asiakaspalaute otetaan huomioon ja yritetään saada mahdollisemman monta käyttäjää.
-
-#### Testaustapoja
-
-Laatikkomallin testauksessam musta laatikko tarkoittaa sitä, ettei sisältöä tiedetä, mutta sille voidaan antaa ja siitä voi saada 
-arvoja. Valkoinen laatikko tarkoittaa sitä, että kaikki laatikon sisältö tiedetään, ja siihen päästään käsiksi. Harmaa laatikko on
-enemmän tai vähemmäm näiden välimuoto. Siinä päästään osittain sisälle, mutta testaus tapahtuu kuitenkin mustan laatikon tasolla.
-
-Integraatiotestaus tarkoittaa sitä, että testataan toimivuus osien välillä.
-
-Regressiotestauksessa ohjelman toimiva osa lakkautetaan toimimasta tarkoitukselliseti. Se tapahtuu usein uusien ja vanhojen osien 
-välillä. Uudessa versiossa vanhan version testi ajetaan uudestaan ja katsotaan onko vika korjattu.
-
-Hyväksymistestauksessa tehdään aloitus testaus tai testataan asiakkaalla.
-
-Toimintaan liittymättömässä testauksessa mitataan esim. suorituskykyä, kuormituskykyä, käyttöliittymän ergonomiaa (mukavuus, 
-helppous) ja  tietoturvaa. Internationalisointi- ja lokalisointitestaus testaa toimivuutta ulkomailla ja kotimaassa.
-
-Desktruktiivisessa testauksessa yritetään kaataa ohjelma tai sen ja saada selville, kuinka ohjelma kestää käyttöä.
-
-#### Testausten osia
-
-Vaatimusanalyysissä yhdessä ohjelmoija kanssa testaaja katsoo testattavat osat koodista. Testausuunnitelma on tarpeen, jos testattavaa on 
-paljon. Testien kehittämisessä valitaan testityökalut. Testien ajossa testaaja suorittava testit ja raportoivat virheistä. Testien 
-raportoinnissa tuotetaan kaaviot, raportit ja se voidaanko ohjelmisto julkaista. Testituloksen analysoinnissa yleensä asiakkaan kanssa 
-mitä ja milloin virheille tehdään. Regressiotestauksessa kokeillaan miten eri komponentit toimivat keskenää, jolloin komponenteista voi 
-olla eri versioita, uusia ja vanhoja.
-
-#### Tuntikirjaus - aikavelhot
-
-Ensimmäiseksi voisi testata koodin alkua, mutta toki voi käyttää mielikuvitusta ja arvioida tulevaisuutta. Tärkein testattava voisi olla opettajan kirjaantuminen, käyttäjätunnus ja salasana. Graafista käyttöliittymää voisi testata sekä varsinaista koodia, pikkuhiljaa työn alkaessa. Kaikki ryhmän jäsenet voivat osallistua omien tai muiden osien testaukseen, mutta voitaisiin nimetä myös testaajahenkilö. Kun testaajia on monta löytyvät virheet helpommin, koska ihmisillä on eri näkökulma. Tosin testaaja voi olla harjaantunut (esim. omia virheitä korjatessaan) ja löytää enemmän virheitä, kuin toiset.
-
-Ohjelmassa esim. pitää tarkistaa, syötetäänkö tuntien määrä lukuina, ettei sekaantuisi kirjaimia. Tärkein testatattava on kuitenkin tietoturvallisuus. Toisaalta on hyvä, että myös käyttöliittymä ja koodi on tarpeeksi eheää. Tietokannat kannattaa tehdä huolella ja onkin luonnollista tarkistaa esim. json- tai xmltiedostojen (jos näitä käytetään) sisältö ajoittain, vaikka ne ovatkin palvelimella. Testaussuunnittelu ja suunnittelu yleensä onkin tulevaisuuden kuvittelua mielikuvituksella.
-
-Myös työnantaja, tässä tapauksessa opettaja voi osallistua testaukseen.
-
-#### Lähteet
-
+author  : Simo Samuli Salonen
+Is good to think always testing or under mind from start of project. In beginning there is no hurry maybe. Bugs should be fixed in places, which are unsure, place is complicated or state is suspicious. Of course, you can use "Testlink"-program if you know how to use it. Before Christmas there may we explore automated testing, but i am not sure about that. Right now there is no automated testing.
+Founding errors may indeed be hard, even you restrict problem to parts. It is not good if you find hole in your program, when it is almost ready to go. Sometimes you just do not find problem in beginning.
+When you are programming it is useful you do some reasonable test, if there is error or there is coming error. For testing programs, there is many several tool for example in visual studio unit testing. It is recommended to use as many as possible testing tools. Some testing tools are free, but some pays. It is like a jungle of testing tools. There is also companies, which test programs. In Visual Studio there is free  program called Nunit, which you can download from package manager. It should be similar to Visual Studios own unit testing.
+Testing is profession. Some functions can be tested by all values. That is called dynamic testing and it is executed for example when program seems to be finished. In testing you should test most important part first. If code wont start working, you should not give up, because you should get help from somebody. The question as a matter of fact is, that is whole plan even possible. In testing you find,  which systems works instead that it works in every system. When program is moved to different hardware, there may be mistakes. Some problems come from humans instead from code or computers. Also other programs or operating systems may be incompatible with your program. This happen for example is some part of those have new version.
+Alpha testing is first testing. In beta testing program will be released to restricted group or everyone and it do not contain many bugs. Feedback from customers is noticed and there should be as many as possible users.
+Testing ways
+In black box model testing, black box means, that you do not know what it contains, but you can give values to it and get values from it. White box means that all you know content and you can access it. Grey box is more or less between white and black. In that you can access partially, but testing happens in black box level.
+Integration testing means, that you test functionality between parts.
+In regression testing some part of program may change and you should do same tests again and also new tests. Then you see, that is problem solved.
+In acceptance testing  you give work to customer and bills can be payed.
+In non-functional testing you measure for example performance, stress ability, ergonomics of user interface (comfort, easiness) and security. International testing test functionality in foreign countries and local testing in home country.
+In destructive testing you try to crash program or find out, how program stands stress using.
+Parts of testing
+In requirements analyse tester together programmer checks parts, which will be tested. Testing plan is needed if there is much test material. You must choose testing tools. Tester run tests and report errors to programmer. In report there is produced charts and that can program be published. Testing result are usually looked with customer and then they find what to do errors and when.
+Tuntikirjaus - Aikavelhot Hour entry - Time Wizards
+First we should test primitive code, but you can also have imagination and forecast future. The most important thing could be teachers user name and password and authentication. You can also start test visual interface and of course actual code, same time when programming work starts. Every group member could take part in own or others part testing, but there can also be specific testing person. When there is many testers, bugs will be found better, because people have different views. Other way tester can be experienced for example from testers own code or find more and different kind of bugs than others.
+In program you should for example check is hours be added in positive integers or natural numbers and that there is no letters in that. Most important tested is of course information security. Other way is good that user interface and code is intact. Object-oriented programming principles are very good and recommend to use if possible. Databases should be accurate and it is useful check xml, json, binary, MySql and sql for example every day, although they are in server. Password should not be published in project. Testing and planning is imagining past, this time and future. All test should also be recorded.
+Also customer, in this case teacher can take part to testing.
+Sources
 Wikiapedia : Ohjelmiston testaaminen
-
-
-
-
-
-
