@@ -1,4 +1,4 @@
-Testing plan
+#Test plan
 
 author  : Simo Samuli Salonen
 
