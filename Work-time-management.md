@@ -33,7 +33,9 @@
 | 7.11| 1h | Katselmointi |
 | 7.11| 1h | Vaatimusmäärittely |
 | 9.11 | 1h | Mapas tapaaminen |
-| Yhteensä | 11h |
+| 30.11 | 1h |Oikolukemista |
+| 2.12 | 3h | Design studio |
+| Yhteensä | 15h |
 
 ## Juha-Matti
 
