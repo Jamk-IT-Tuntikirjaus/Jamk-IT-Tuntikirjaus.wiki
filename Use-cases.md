@@ -30,10 +30,10 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 ### 1. Record working hours - Elli
 
-* use case
-  * huh
+ As a lecturer, I want to keep track of my working  hours. 
 
 ### 2. View work done - Elli
+As a lecturer, I want to see made working hours. 
 
 ### 3. Set required working hours
 
