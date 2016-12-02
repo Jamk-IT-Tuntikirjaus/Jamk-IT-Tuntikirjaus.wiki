@@ -19,7 +19,8 @@
 | 7.11 | 1½h | Katselmointi |
 | 9.11 | 1h | Tapaaminen ja riskien järjestelyä |
 | 23.11 | 5h | MAPAS, Angular2, virtuaalikone jne. |
-| Yhteensä | 12½h |
+| 1.12 | 2h | Hieman Angular2:seen tutustumista |
+| Yhteensä | 14½h |
 
 ## Elli
 
