@@ -49,7 +49,8 @@
 | 26.10 | 3h | Use case jutut |
 | 9.11 | 1h | Mapas tapaaminen |
 | 22.11 | 2h | Technical Documentation |
-| Yhteensä | 14h |
+| 2.12 | 3h | Design studio |
+| Yhteensä | 17h |
 
 ## Lauri
 
@@ -65,7 +66,8 @@
 | 13.11 | 3h | Tilannekatsaus tiimissä ja asiakkaan kanssa |
 | 22.11 | ½h | Leader tapaaminen |
 | 23.11 | 5h | Virtuaalikoneen pystytys, angular2, docker jne. asennus ja testiajo |
-| Yhteensä | 22h |
+| 2.12 | 3h | Design studio |
+| Yhteensä | 25h |
 
 ## Simo
 
@@ -77,4 +79,5 @@
 | 2.11 | 2h | Testaussuunnitelma aloitettu |
 | 26.10 | 3h | Use caset |
 | 9.11 | 1h | Mapas tapaaminen |
-| Yhteensä | 12h |
+| 2.12 | 3h | Design studio |
+| Yhteensä | 15h |
