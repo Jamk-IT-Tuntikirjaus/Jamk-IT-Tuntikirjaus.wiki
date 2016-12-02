@@ -20,7 +20,8 @@
 | 9.11 | 1h | Tapaaminen ja riskien järjestelyä |
 | 23.11 | 5h | MAPAS, Angular2, virtuaalikone jne. |
 | 1.12 | 2h | Hieman Angular2:seen tutustumista |
-| Yhteensä | 14½h |
+| 2.12 | 3h | Design studio |
+| Yhteensä | 17½h |
 
 ## Elli
 
