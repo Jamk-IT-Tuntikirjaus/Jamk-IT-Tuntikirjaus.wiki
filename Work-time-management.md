@@ -79,5 +79,7 @@
 | 2.11 | 2h | Testaussuunnitelma aloitettu |
 | 26.10 | 3h | Use caset |
 | 9.11 | 1h | Mapas tapaaminen |
+| 23.11 | 5h |Paikalla virtuaalikone, Angular2 jne.
+| 2.12 | 2h | Test plan tehty
 | 2.12 | 3h | Design studio |
-| Yhteensä | 15h |
+| Yhteensä | 22h |
