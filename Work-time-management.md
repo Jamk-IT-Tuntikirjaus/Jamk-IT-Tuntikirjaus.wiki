@@ -21,7 +21,8 @@
 | 23.11 | 5h | MAPAS, Angular2, virtuaalikone jne. |
 | 1.12 | 2h | Hieman Angular2:seen tutustumista |
 | 2.12 | 3h | Design studio |
-| Yhteensä | 17½h |
+| 14.12 | 5h | Mockup |
+| Yhteensä | 22½h |
 
 ## Elli
 
@@ -67,7 +68,8 @@
 | 22.11 | ½h | Leader tapaaminen |
 | 23.11 | 5h | Virtuaalikoneen pystytys, angular2, docker jne. asennus ja testiajo |
 | 2.12 | 3h | Design studio |
-| Yhteensä | 25h |
+| 14.12 | 5h | Mockup |
+| Yhteensä | 30h |
 
 ## Simo
 
@@ -79,7 +81,8 @@
 | 2.11 | 2h | Testaussuunnitelma aloitettu |
 | 26.10 | 3h | Use caset |
 | 9.11 | 1h | Mapas tapaaminen |
-| 23.11 | 5h |Paikalla virtuaalikone, Angular2 jne.
-| 2.12 | 2h | Test plan tehty
+| 23.11 | 5h |Paikalla virtuaalikone, Angular2 jne. |
+| 2.12 | 2h | Test plan tehty |
 | 2.12 | 3h | Design studio |
-| Yhteensä | 22h |
+| 14.12 | 5h | Mockup |
+| Yhteensä | 27h |
