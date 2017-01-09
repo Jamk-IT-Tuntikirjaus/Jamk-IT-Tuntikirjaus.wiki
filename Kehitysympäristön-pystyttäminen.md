@@ -37,3 +37,5 @@ Tämän jälkeen kopioi tuntikirjauksen wiki jos haluat muokata sitä lokaalisti
 Avaa uusi terminaali tai sulje serveri.  
 Jos olet vielä angular kansiossa, mene roottiin komennolla cd ..  
 Rootissa aja komento git clone *repon wiki sivun linkki*  
+Jos haluat Ubuntu Maten ikkunan isommaksi, mene Maten sisällä System - Preferences - Hardware - Display ja vaihda ruudun  
+kokoa omaa näyttöä vastaavaksi.
