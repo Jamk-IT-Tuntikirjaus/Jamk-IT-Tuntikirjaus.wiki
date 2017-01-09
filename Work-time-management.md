@@ -49,9 +49,10 @@
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
 | 26.10 | 3h | Use case jutut |
-| 9.11 | 1h | Mapas tapaaminen |
+| 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, git| 9.11 | 1h | Mapas tapaaminen |
 | 22.11 | 2h | Technical Documentation |
 | 2.12 | 3h | Design studio |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | Yhteensä | 17h |
 
 ## Lauri
@@ -86,4 +87,5 @@
 | 2.12 | 2h | Test plan tehty |
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | Yhteensä | 27h |
