@@ -22,8 +22,8 @@
 | 1.12 | 2h | Hieman Angular2:seen tutustumista |
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
-| 9.1. | 4h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 26½h |
+| 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
+| Yhteensä | 27½h |
 
 ## Elli
 
