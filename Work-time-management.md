@@ -88,4 +88,4 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 27h |
+| Yhteensä | 35h |
