@@ -53,7 +53,7 @@
 | 22.11 | 2h | Technical Documentation |
 | 2.12 | 3h | Design studio |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 17h |
+| Yhteensä | 25h |
 
 ## Lauri
 
