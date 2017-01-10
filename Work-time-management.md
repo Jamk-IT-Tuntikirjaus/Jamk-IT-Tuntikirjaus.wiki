@@ -71,7 +71,8 @@
 | 23.11 | 5h | Virtuaalikoneen pystytys, angular2, docker jne. asennus ja testiajo |
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
-| Yhteensä | 30h |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
+| Yhteensä | 38h |
 
 ## Simo
 
