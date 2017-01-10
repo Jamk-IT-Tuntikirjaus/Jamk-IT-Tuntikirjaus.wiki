@@ -59,6 +59,7 @@
 | 2.12 | 3h | Design studio |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | X-LARGEN paikannusta 8D |
+| 10.1. | 3h | Sivun objektien luonnin tutkimista ja kirjaston objektin käyttö |
 
 | Yhteensä | 31h |
 
