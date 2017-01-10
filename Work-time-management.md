@@ -25,7 +25,7 @@
 | 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 7h | Ulkoasun luomista ja angularin kanssa taistelu |
 
-| Yhteensä | 33½h |
+| Yhteensä | 34½h |
 
 ## Elli
 
