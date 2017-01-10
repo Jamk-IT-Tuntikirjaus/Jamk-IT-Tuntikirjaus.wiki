@@ -36,9 +36,10 @@
 | 7.11| 1h | Katselmointi |
 | 7.11| 1h | Vaatimusmäärittely |
 | 9.11 | 1h | Mapas tapaaminen |
-| 30.11 | 1h |Oikolukemista |
+| 30.11 | 2h |Oikolukemista |
 | 2.12 | 3h | Design studio |
-| Yhteensä | 15h |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
+| Yhteensä | 24h |
 
 ## Juha-Matti
 
