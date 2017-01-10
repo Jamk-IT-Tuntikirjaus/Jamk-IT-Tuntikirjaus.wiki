@@ -23,7 +23,9 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 27½h |
+| 10.1. | 7h | Ulkoasun luomista ja angularin kanssa taistelu |
+
+| Yhteensä | 34½h |
 
 ## Elli
 
@@ -36,9 +38,12 @@
 | 7.11| 1h | Katselmointi |
 | 7.11| 1h | Vaatimusmäärittely |
 | 9.11 | 1h | Mapas tapaaminen |
-| 30.11 | 1h |Oikolukemista |
+| 30.11 | 2h |Oikolukemista |
 | 2.12 | 3h | Design studio |
-| Yhteensä | 15h |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
+| 10.1. | 6h | Koodareiden avustamista |
+
+| Yhteensä | 30h |
 
 ## Juha-Matti
 
@@ -53,7 +58,9 @@
 | 22.11 | 2h | Technical Documentation |
 | 2.12 | 3h | Design studio |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 25h |
+| 10.1. | 6h | X-LARGEN paikannusta 8D |
+
+| Yhteensä | 31h |
 
 ## Lauri
 
@@ -72,7 +79,9 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 38h |
+| 10.1. | 6h | Korttejen tekemistä |
+
+| Yhteensä | 44h |
 
 ## Simo
 
@@ -89,4 +98,6 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| Yhteensä | 35h |
+| 10.1. | 6h | Buttoneita |
+
+| Yhteensä | 41h |
