@@ -38,4 +38,8 @@ Avaa uusi terminaali tai sulje serveri.
 Jos olet vielä angular kansiossa, mene roottiin komennolla cd ..  
 Rootissa aja komento git clone *repon wiki sivun linkki*  
 Jos haluat Ubuntu Maten ikkunan isommaksi, mene Maten sisällä System - Preferences - Hardware - Display ja vaihda ruudun  
-kokoa omaa näyttöä vastaavaksi.
+kokoa omaa näyttöä vastaavaksi.  
+
+bootstrap lisäys npm install ng2-bootstrap --save  
+lisää bootstrap material linkki app/index.html tiedoston headeriin:
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">  
