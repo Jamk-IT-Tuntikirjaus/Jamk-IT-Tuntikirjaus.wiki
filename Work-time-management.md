@@ -23,9 +23,11 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| 10.1. | 7h | Ulkoasun luomista ja angularin kanssa taistelu |
+| 10.1. | 7h | Ulkoasun luomista, angularin kanssa taistelu ja ympäristön pystytys ohjeen kirjoitusta |
+| 10.1. | 3h | Ubuntun asennusta läppärille |
+| 11.1. | 5h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
 
-| Yhteensä | 34½h |
+| Yhteensä | 42½h |
 
 ## Elli
 
