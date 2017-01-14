@@ -17,10 +17,11 @@
 
 # System administrator
 
-![]()
 
 ## Persona
+*Administrator
 ### Values
+* I want to change settings easily. 
 ### Group/Segment:
 
   * administrator of the system
