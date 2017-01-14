@@ -31,7 +31,9 @@
 ![]()
 
 ## Persona
+* Head of teaching
 ### Values
+* I want to spend less time doing paper work. 
 ### Group/Segment:
 
   * administrator of the teaching
