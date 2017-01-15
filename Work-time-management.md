@@ -82,9 +82,11 @@
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| 10.1. | 6h | Korttejen tekemistä |
+| 10.1. | 6h | Korttejen (md-card) tekemistä |
+| 11.1. | 10h | Menun tekemistä ja sivun layoutin routtaamista |
+| 15.1. | 1,5h | Seuraavan sprintin valmistelut |
 
-| Yhteensä | 44h |
+| Yhteensä | 55,5h |
 
 ## Simo
 
