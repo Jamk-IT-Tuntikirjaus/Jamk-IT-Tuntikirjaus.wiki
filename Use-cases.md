@@ -26,7 +26,7 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 ## Lecturer
 
-![Lecturer use cases](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Lecturer.PNG)
+![Lecturer use cases](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/Lecturer.PNG)
 
 ### 1. Record working hours - Elli
 
