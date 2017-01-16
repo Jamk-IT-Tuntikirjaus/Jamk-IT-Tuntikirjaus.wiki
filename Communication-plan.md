@@ -9,7 +9,7 @@ Mäkinen Lauri|	Team member, manager|	H9142@student.jamk.fi
 Kokkonen Juha-Matti|	Team member, free mind| juhamk91@gmail.com
 Manninen Eetu|	Team member, coder|	h3667@student.jamk.fi
 Salonen Simo|	Team member|	h8482@student.jamk.fi
-Aurasmaa Ellinoor|	Team member, secretary| H9571@student.jamk.fi
+Aurasmaa Ellinoora|	Team member, secretary| H9571@student.jamk.fi
 Rintamäki Marko|	Supervisor|	marko.rintamaki@jamk.fi
 Esa Salmikangas|	Client|	esa.salmikangas@jamk.fi
 
