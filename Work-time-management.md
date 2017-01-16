@@ -26,8 +26,9 @@
 | 10.1. | 7h | Ulkoasun luomista, angularin kanssa taistelu ja ympäristön pystytys ohjeen kirjoitusta |
 | 10.1. | 3h | Ubuntun asennusta läppärille |
 | 11.1. | 5h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
+| 16.1. | 8h | Grafiikan tekemistä angularilla sekä hammerjs käyttöönotto testi |
 
-| Yhteensä | 42½h |
+| Yhteensä | 50½h |
 
 ## Elli
 
