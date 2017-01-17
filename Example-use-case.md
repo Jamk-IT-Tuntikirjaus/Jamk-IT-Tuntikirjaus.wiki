@@ -3,8 +3,8 @@
 As a system administrator I want to view change logs to detect unusual activity in system
 
 #### Diagram
-![GitHub Logo](/images/logo.png)
-[http://yuml.me/047b7859](/images/diagram)
+
+http://yuml.me/047b7859
 
 Actor: System administrator
 
