@@ -19,7 +19,7 @@
 
 
 ## Persona
-*Administrator Tero Kukkamäki
+* Administrator Tero Kukkamäki
 * Tero Kukkamäki is 45 years old he is an administrator. 
 
 ### Values
