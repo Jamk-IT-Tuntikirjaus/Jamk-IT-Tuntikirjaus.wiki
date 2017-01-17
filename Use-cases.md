@@ -176,7 +176,7 @@ Every day when there is lessons
 As a system administror i check user groups are safe.
 
 #### Diagram
-![](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/EUG.PNG)
+![](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/EUG.PNG)
 
 Actor:System administrator
 
@@ -258,7 +258,7 @@ As a System Admin, I need to be able to edit system configurations.
 
 #### Diagram
 
-![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Sys_Admin_Configs.png)
+![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/Sys_Admin_Configs.png)
 
 Actor: system administrator
 
@@ -300,7 +300,7 @@ As a System Admin, I need to have full control of the whole system.
 
 #### Diagram
 
-![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/Sys_Admin_Full_Control.png)
+![Configuration UML](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/Sys_Admin_Full_Control.png)
 
 Actor: system administrator
 
