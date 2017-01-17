@@ -136,7 +136,7 @@ As a head of teaching i check that everyone has done their hours.
 
 
 
-![Diagram](Jamk-IT-Tuntikirjaus/images/HOT.PNG)
+![Diagram](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/HOT.PNG)
 
 
 Actor:Head of teaching
