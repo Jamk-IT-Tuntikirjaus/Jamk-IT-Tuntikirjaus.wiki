@@ -1,6 +1,6 @@
 # Teacher
 
-![]()
+
 
 ## Persona
 
@@ -30,7 +30,7 @@
 
 # Principal teacher
 
-![]()
+
 
 ## Persona
 * Head of teaching
