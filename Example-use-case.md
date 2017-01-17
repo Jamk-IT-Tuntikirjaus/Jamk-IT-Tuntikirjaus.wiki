@@ -4,7 +4,7 @@ As a system administrator I want to view change logs to detect unusual activity 
 
 #### Diagram
 
-http://yuml.me/047b7859
+[](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/kaavio.png)
 
 Actor: System administrator
 
