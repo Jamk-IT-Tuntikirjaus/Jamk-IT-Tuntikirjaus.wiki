@@ -86,8 +86,10 @@
 | 10.1. | 6h | Korttejen (md-card) tekemistä |
 | 11.1. | 10h | Menun tekemistä ja sivun layoutin routtaamista |
 | 15.1. | 1,5h | Seuraavan sprintin valmistelut |
+| 16.1. | 8h | Sprintin aloitus ja tehtävien jako. Backend setupin aloitus. Azure pystyyn |
+| 17.1. | 5h | Baasbox pystyyn |
 
-| Yhteensä | 55,5h |
+| Yhteensä | 68,5h |
 
 ## Simo
 
