@@ -36,7 +36,19 @@ First we should test primitive code, but you can also have imagination and forec
 
 In program you should for example check is hours be added in positive integers or natural numbers and that there is no letters in that. Most important tested is of course information security. Other way is good that user interface and code is intact. Object-oriented programming principles are very good and recommend to use if possible. Databases should be accurate and it is useful check xml, json, binary, MySql and sql for example every day, although they are in server. Password should not be published in project. Testing and planning is imagining past, this time and future. All test should also be recorded.
 
+We should test that is code timed right and how it works in smartphone. Every button should do what is need and do not mistakes. If we need to write or read text, its must be in right format and if is not, function should be prevented.
+
+Navigation between views, screens and pages should be checked.
+
+Teacher names should listed properly and everyone of them should see only their own places.
+
+We shoul chech perfomance and fitness in smartphones. Security test is also important.
+
 Also customer, in this case teacher can take part to testing.
+
+# Karma and Jasmine
+
+With Angular 2 there comes Karma testing framwork and Jasmine, which test JavaScript. They work well together. There is also Mocha, QUnit, Jenkins, TravisCi and CircleCi, but we don't use them in this project.
 
 Sources
 Wikiapedia : Ohjelmiston testaaminen
