@@ -1,45 +1,47 @@
-Kehitys tapahtuu Ubuntulla, jollei sinulla ole Ubuntua, lataa VirtualBox Oraclelta.  
-Lataa ubuntu mate 16.04.1 desktop.  
-Virtuaalikoneen luonnissa valitse tyypiksi Linux ja versioksi Ubuntu 64 bit.  
-Muistinmääräksi haluamasi määrä, tässä tapauksessa 4gigaa.  
-Luo virtuaalikovalevy.  
-Valitse kansioksi D:\ jos teet labranetissä.  
-16gb, VDI ja Fixed size.  
-Tämän jälkeen mene asetuksiin ja valitse general - advanced ja muuta snapshot kansio myös D:lle.  
+The development environment is Ubuntu, so if you don't have Ubuntu, please download VirtualBox from Oracle.  
+Download Ubuntu mate 16.04.1 desktop.  
+When setting up the virtual computer, select Linux and Ubuntu 64 bit.  
+You can specify the ram, in this case, 4gigs should be fine.  
+Create a virtual hard drive.  
+Select D:\ as the folder if you are working in Labranet.  
+16gb, VDI and Fixed size.
+After this, go to the setting and select general - advanced and change the snapshot folder to D: also.  
 System - Processor -> 4 CPU.  
-Display - Screen -> Video memory 128mb, monitor count 2 jos on.  
-Storage -> Vaihda controller ideen aikaisemmin ladattu ubuntun .ISO tiedosto, klikkaamalla attribuutin alla olevaa   levykkeen kuvaa (oikeassa sivussa) pääset valitsemaan tiedoston.  
-Käynnistä virtuaalikone.  
-Asenna Ubuntu Mate.  
-Päivitykset mukaan.  
-Pyyhi levy ja asenna.  
-Kun olet päässyt Ubuntuun sisään, avaa terminaali.  
-Kirjoita sudo add-apt-repository ppa:webupd8team/atom, sudo apt update ja sen jälkeen sudo apt install atom.  
-Sitten sudo apt install curl.  
-curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -   
-sudo apt-get install -y nodejs  
-Tämän jälkeen npm version komennolla näkee versiot, katso kohtaa node, jos versio näyttää hyvältä, jatka eteenpäin.  
-Mene githubbiin ja forkkaa angular2.  
-Sitten terminaaliin git clone *repositoryn osoite*.  
-Mene terminaalissa angularin kansioon ja aja komennot:  
+Display - Screen -> Video memory 128mb, monitor count 2 if you want to.  
+Storage -> Change controller ide to the previously downloaded Ubuntu .iso. You can do this by clicking the disk image  
+under the disk image (right side).  
+Boot up the virtual machine.  
+Install Ubuntu Mate.  
+Install updates.  
+Select the option of wiping the data and installing.  
+When you are able to log into Ubuntu, open the terminal.  
+Write sudo add-apt-repository ppa:webupd8team/atom, sudo apt update and sudo apt install atom.  
+After that, sudo apt install curl.  
+Then, curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -   
+Then, sudo apt-get install -y nodejs  
+After this, using npm version command, you will see the version numbers. Look at node and if the version number looks  
+correct, continue.  
+Go to github and fork angular2.  
+Then in the terminal, git clone "repository path here".  
+Change your folder to where angular2 is located and run the following commands:  
 sudo npm install --global  
 sudo npm install  
 sudo npm run server  
-Nyt virtuaali koneella pystyy menemään localhost:3000 selaimella.  
-HUOM. Jos serveri komennosta tulee erroria / et pääse localhostiin, saatat joutua forkkaamaan uudestaan angular2 repon.  
-Jos sivu tulee näkyviin, onneksi olkoon, kaikki meni hyvin.  
-Avaa atom ja mene siellä file ja etsi angular2 kansio, sieltä src ja index.html. Tätä sivua muokkaamalla localhost sivu   muuttuu.  
-Halutessasi voit asentaa atomiin seuraavia packageja:  
+Now you can access localhost:3000 in any browser.  
+NOTE. If server command gives you an error or you cannot access localhost, you might have to fork the repository again.  
+If you can see the page, congratulations, everything is working.  
+Open atom and there choose file and search for the angular2 folder. From here you can change the look of the page.  
+If you want, you can install the following packages to atom:  
 atom-typescript  
 markdown-writer  
   
-Tämän jälkeen kopioi tuntikirjauksen wiki jos haluat muokata sitä lokaalisti.  
-Avaa uusi terminaali tai sulje serveri.  
-Jos olet vielä angular kansiossa, mene roottiin komennolla cd ..  
-Rootissa aja komento git clone *repon wiki sivun linkki*  
-Jos haluat Ubuntu Maten ikkunan isommaksi, mene Maten sisällä System - Preferences - Hardware - Display ja vaihda ruudun  
-kokoa omaa näyttöä vastaavaksi.  
-
-bootstrap lisäys npm install ng2-bootstrap --save  
-lisää bootstrap material linkki app/index.html tiedoston headeriin:
+After this, copy the repository from tuntikirjaus wiki, if you want to change it locally.  
+Open a new terminal window or close the server with ctrl+c command.  
+If you are still in the angular2 folder, go to root using command cd ..  
+In root, git clone "link to the wiki repository".  
+If you want to make the Ubuntu Mate window bigger in the vm window, inside Mate go to System - Preferences - Hardware -  
+Display and change the screen size to match your screen.  
+  
+Adding bootstrap inside the angular2 folder using command: npm install ng2-bootstrap --save  
+Insert the bootstrap material link to the header of src/app/index.html:  
 <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">  
