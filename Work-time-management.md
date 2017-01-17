@@ -110,4 +110,4 @@
 | 16.1 | 8h | Karmin ja Jasmine |
 | 17.1 | 8h | Karmin ja Jasmine |
 
-| Yhteensä | 41h |
+| Yhteensä | 57h |
