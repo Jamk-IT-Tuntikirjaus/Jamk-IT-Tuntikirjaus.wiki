@@ -19,9 +19,11 @@
 
 
 ## Persona
-*Administrator
+*Administrator Tero Kukkamäki
+* Tero Kukkamäki is 45 years old he is an administrator. 
+
 ### Values
-* I want to change settings easily. 
+* He wants to make quick setting change.  
 ### Group/Segment:
 
   * administrator of the system
@@ -32,8 +34,8 @@
 
 ## Persona
 * Head of teaching
+* Sirpa Sirpaleinen 
 ### Values
 * I want to spend less time doing paper work. 
 ### Group/Segment:
-
-  * administrator of the teaching
+ * administrator of the teaching
