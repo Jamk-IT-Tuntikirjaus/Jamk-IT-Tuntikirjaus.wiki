@@ -28,11 +28,11 @@ Use cases that have come up from now in a nondefinitive arrangement
 
 ![Lecturer use cases](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/blob/master/images/Lecturer.PNG)
 
-### 1. Record working hours - Elli
+### 1. Record working hours 
 
  As a lecturer, I want to keep track of my working  hours. 
 
-### 2. View work done - Elli
+### 2. View work done 
 As a lecturer, I want to see made working hours. 
 
 ### 3. Set required working hours
