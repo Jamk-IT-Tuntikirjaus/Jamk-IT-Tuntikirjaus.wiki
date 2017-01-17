@@ -107,5 +107,7 @@
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | Buttoneita |
+| 16.1 | 8h | Karmin ja Jasmine |
+| 17.1 | 8h | Karmin ja Jasmine |
 
 | Yhteensä | 41h |
