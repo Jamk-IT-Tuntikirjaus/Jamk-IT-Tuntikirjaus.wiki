@@ -90,9 +90,10 @@
 | 11.1. | 10h | Menun tekemistä ja sivun layoutin routtaamista |
 | 15.1. | 1,5h | Seuraavan sprintin valmistelut |
 | 16.1. | 8h | Sprintin aloitus ja tehtävien jako. Backend setupin aloitus. Azure pystyyn |
-| 17.1. | 5h | Baasbox pystyyn |
+| 17.1. | 6h | Baasbox pystyyn |
+| 18.1. | 8h | Baasbox toteutuksen suunnittelu ja testaus. Leader palaveri |
 
-| Yhteensä | 68,5h |
+| Yhteensä | 77,5h |
 
 ## Simo
 

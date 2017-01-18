@@ -8,26 +8,46 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 | Aihe | Aloitettu | Tehty | Edistyy |
 |:-:|:-:|:-:|:-:|
-| Dokumentaatio | 28.9 | - | 👍 |
-| Use case | 24.10 | - | 👍 |
-| Vaatimusmäärittely | 24.10 | - | 👍 |
-| Tekninen dokumentaatio | 22.11 | - | 👍 |
+| Dokumentaatio | 28.9 | - | Tarkistettu 16.1. (Esan hyväksyttävä) |
+| Use case | 24.10 | - | Tarkistettu 16.1. (Esan hyväksyttävä) |
+| Vaatimusmäärittely | 24.10 | - | Tarkistettu 16.1. (Esan hyväksyttävä) |
+| Tekninen dokumentaatio | 22.11 | - | Tarkistettu 16.1. (Esan hyväksyttävä) |
 
 ## Edistymisiä
 
+### Sprint 1
+* Karma/Jasmine testiketjun käyttöönotto ja projektiin liittäminen
+* Ensimmäisten visuaalisten leiskojen teko
+* Baasbox pystytys ja apin suunnittelu
+
+> #### Sprint 0
+* Ympäristöt pystytetty
+* Projektissa käytettävät visuaaliset komponentit käyty läpi
+
+> #### 2016
 * Dokumentit hyvällä mallilla
 * Angular2 webpack boilerplate kokeilussa (mahdollistaa suoran docker imagen leipomisen)
 
+
 ## Ongelmia
 
+### Sprint 1
+* Päällekkäiset aikataulut ja terveenä pysyminen
+
+> #### Sprint 0
+* Angular2 modulejen käytön opettelu
+
+> #### 2016
 * Saada CI ketju kuntoon. Github/Gitlab(konttien jako?) -> CircleCI -> Heroku -> ???
 * Huono end to end näkyvyys ketjulla
 * Tarvitaan deployment plan
 * Sopivan ajan löytäminen Esan kanssa vaikeata
 
+
 ## Esteitä
 
-* Totaalisia esteitä
+>"Jos ei tiedolla tai taidolla niin sitten yli vaikka puhtaalla hulluudella!"  
+>*Aikavelhot tiimi*
 
 # Katselmoinnit
 
@@ -36,23 +56,23 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Työskentelytilat | D322B | 10.10.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
-| Työkalut ja koneet | Projektitilan tietokoneilla | | Ohjaaja + Tiimi | |
-| Versiohallinta + lähdekoodi | Github | | |
-| Tehtävien hallinta | Yhdessä sovitaan | | |
-| Kommunikaatio toimeksiantalle | Slack | | |
+| Työskentelytilat | D432 | 15.12.2017 | Ohjaaja + Tiimi  | Lauri |
+| Työkalut ja koneet | Projektitilan tietokoneilla | 9.1.2016 | Ohjaaja + Tiimi | Lauri |
+| Versiohallinta + lähdekoodi | Github | 28.9 | Ohjaaja + tiimi | Elli |
+| Tehtävien hallinta | Lauri on Product Owneri | 15.12 | Ohjaaja + tiimi | Lauri |
+| Kommunikaatio toimeksiantalle | Slack | 28.9 | Ohjaaja + tiimi | Lauri |
 
 
 ### Projektidokumentaatio, Katselmointi ennen 1.12.2016
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksyi | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Esiprojektisuunnitelma | Valmis katselmointiin | 24.10.2016 | Tiimi(-Eetu) | Lauri |
-| Esivaatimusmäärittely | Katselmointi ennen 1.12.2016 | 24.10.2016 | Tiimi(-Eetu) | Elli |
-| Projektisuunnitelma   |  | | | Lauri |
-| Vaatimusmäärittely | - | | | Elli |
-| Testaussuunnitelma | Katselmointi ennen 1.12.2016 | | | Simo |
+| Esiprojektisuunnitelma | Katselmoitu | 24.10.2016 | Tiimi(-Eetu) | Lauri |
+| Esivaatimusmäärittely | Katselmoitu | 24.10.2016 | Tiimi(-Eetu) | Elli |
+| Projektisuunnitelma   | Esikatselmoitu 16.1 | | | Lauri |
+| Vaatimusmäärittely | Esikatselmoitu 16.1 | | | Elli |
+| Testaussuunnitelma | Sovittu, että aletaan päivittämään yhdessä, kun testaus alkaa | | | Simo |
 | Lähdekoodi | - | | | ? |
-| Tekninendokumentaatio (Arkkitehtuuri + toiminnallinenmäärittely) | Katselmointi ennen 1.12.2016 | | | Juha-Matti |
-| Käyttöohje | Katselmointi ennen 1.12.2016 | | | Eetu |
+| Tekninendokumentaatio (Arkkitehtuuri + toiminnallinenmäärittely) | Seuraava päivitys sprintissä 2 | 16.1 | Tiimi | Juha-Matti |
+| Käyttöohje | Hyväksytty pohja. Päivittäminen alkaa sprintissä 2 | 16.1 | Tiimi | Eetu |
 | Oppimispäiväkirja | - |  | | Yksilöittäin |
