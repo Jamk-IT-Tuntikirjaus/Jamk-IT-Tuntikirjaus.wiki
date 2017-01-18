@@ -64,8 +64,9 @@
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | X-LARGEN paikannusta 8D |
 | 10.1. | 3h | Sivun objektien luonnin tutkimista ja kirjaston objektin käyttö |
-
-| Yhteensä | 31h |
+| 16.1 | 9h | Login template nappi ja kalenteri pohja osittaisella toiminnalla  |
+| 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
+| Yhteensä | 49h |
 
 ## Lauri
 
