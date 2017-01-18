@@ -39,9 +39,34 @@ After this, copy the repository from tuntikirjaus wiki, if you want to change it
 Open a new terminal window or close the server with ctrl+c command.  
 If you are still in the angular2 folder, go to root using command cd ..  
 In root, git clone "link to the wiki repository".  
-If you want to make the Ubuntu Mate window bigger in the vm window, inside Mate go to System - Preferences - Hardware -  
-Display and change the screen size to match your screen.  
+If you want to make the Ubuntu Mate window bigger in the vm window, inside Mate go to System - Preferences - Hardware - Display and change the screen size to match your screen.  
   
 Adding bootstrap inside the angular2 folder using command: npm install ng2-bootstrap --save  
 Insert the bootstrap material link to the header of src/app/index.html:  
 <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">  
+Install ng2 material with command: npm install @angular/material  
+Insert these two links to the header of index.html:  
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">  
+<link href="https://unpkg.com/@angular/material/core/theming/prebuilt/indigo-pink.css" rel="stylesheet">  
+Install hammerjs with: npm install hammerjs --save  
+Make sure the hammerjs file is imported in app/polyfills.browser.ts, if not add this line: import 'hammerjs';  
+If you want to use the gesture emulator in desktop browser, add this to index.html head:  
+<script src="http://cdn.rawgit.com/hammerjs/touchemulator/master/touch-emulator.js"></script>  
+    <script>  
+      TouchEmulator();  
+    </script>  
+Go to app/app.module.ts and add these lines:  
+import { HammerGestureConfig, HAMMER_GESTURE_CONFIG } from '@angular/platform-browser';  
+export class MyHammerConfig extends HammerGestureConfig  {  
+  overrides = <any>{  
+      'swipe': {velocity: 0.4, threshold: 20} // override default settings  
+  }  
+}  
+And into @Ng2Module{  
+providers: [ ...,  
+{  
+      provide: HAMMER_GESTURE_CONFIG,  
+      useClass: MyHammerConfig  
+}  
+... ]  
+}  
