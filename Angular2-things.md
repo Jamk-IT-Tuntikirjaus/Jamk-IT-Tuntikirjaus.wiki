@@ -12,7 +12,10 @@
     })
 
 ###home.components.ts
-  Mainitse templatessa <ademo></ademo>
+
+  Mainitse templatessa
+
+    <ademo></ademo>
 
 ##Mitä pitää tehdä kun tekee oman componentin käyttäen moduulia
 ###app.module.ts
