@@ -27,8 +27,9 @@
 | 10.1. | 3h | Ubuntun asennusta läppärille |
 | 11.1. | 5h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
 | 16.1. | 8h | Grafiikan tekemistä angularilla sekä hammerjs käyttöönotto testi |
+| 17.1. | 1h | Käyttöönotto dokumentin kääntö Englanniksi |
 
-| Yhteensä | 50½h |
+| Yhteensä | 51½h |
 
 ## Elli
 
