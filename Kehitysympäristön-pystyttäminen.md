@@ -56,12 +56,12 @@ If you want to use the gesture emulator in desktop browser, add this to index.ht
       TouchEmulator();  
     </script>  
 Go to app/app.module.ts and add these lines:  
-    `import { HammerGestureConfig, HAMMER_GESTURE_CONFIG } from '@angular/platform-browser';  
+    import { HammerGestureConfig, HAMMER_GESTURE_CONFIG } from '@angular/platform-browser';  
      export class MyHammerConfig extends HammerGestureConfig  {  
        overrides = <any>{  
            'swipe': {velocity: 0.4, threshold: 20} // override default settings  
        }  
-     } `
+     }
 And into @Ng2Module{  
 providers: [ ...,  
 {  
