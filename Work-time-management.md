@@ -64,9 +64,10 @@
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | X-LARGEN paikannusta 8D |
 | 10.1. | 3h | Sivun objektien luonnin tutkimista ja kirjaston objektin käyttö |
+| 11.1 | 6h | ng2-bootstrap demoja |
 | 16.1 | 9h | Login template nappi ja kalenteri pohja osittaisella toiminnalla  |
 | 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
-| Yhteensä | 49h |
+| Yhteensä | 55h |
 
 ## Lauri
 
@@ -109,7 +110,8 @@
 | 14.12 | 5h | Mockup |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | Buttoneita |
+| 11.1 | 6h | Testausta |
 | 16.1 | 8h | Karmin ja Jasmine |
 | 17.1 | 8h | Karmin ja Jasmine |
 
-| Yhteensä | 57h |
+| Yhteensä | 63h |
