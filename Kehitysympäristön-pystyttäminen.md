@@ -62,7 +62,7 @@ export class MyHammerConfig extends HammerGestureConfig  {
       'swipe': {velocity: 0.4, threshold: 20} // override default settings  
   }  
 }  
-And into @Ng2Module{  
+And into      @Ng2Module{  
 providers: [ ...,  
 {  
       provide: HAMMER_GESTURE_CONFIG,  
