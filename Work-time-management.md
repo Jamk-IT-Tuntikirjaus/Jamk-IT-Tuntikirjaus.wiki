@@ -22,15 +22,15 @@
 | 1.12 | 2h | Hieman Angular2:seen tutustumista |
 | 2.12 | 3h | Design studio |
 | 14.12 | 5h | Mockup |
-| 9.1. | 5h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
-| 10.1. | 7h | Ulkoasun luomista, angularin kanssa taistelu ja ympäristön pystytys ohjeen kirjoitusta |
-| 10.1. | 3h | Ubuntun asennusta läppärille |
-| 11.1. | 5h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
+| 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
+| 10.1. | 8h | Ulkoasun luomista, angularin kanssa taistelu ja ympäristön pystytys ohjeen kirjoitusta |
+| 10.1. | 8h | Ubuntun asennusta läppärille |
+| 11.1. | 7h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
 | 16.1. | 8h | Grafiikan tekemistä angularilla sekä hammerjs käyttöönotto testi |
 | 17.1. | 1h | Käyttöönotto dokumentin kääntö Englanniksi |
 | 18.1 | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
 
-| Yhteensä | 61½h |
+| Yhteensä | 72½h |
 
 ## Elli
 
