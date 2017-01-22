@@ -70,7 +70,8 @@
 | 11.1 | 6h | ng2-bootstrap demoja |
 | 16.1 | 9h | Login template nappi ja kalenteri pohja osittaisella toiminnalla  |
 | 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
-| Yhteensä | 55h |
+| 18.1 | 5h | Dokumentteja ja Login template säätöä |
+| Yhteensä | 60h |
 
 ## Lauri
 
