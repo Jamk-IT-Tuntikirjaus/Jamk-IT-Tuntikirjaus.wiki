@@ -119,5 +119,6 @@
 | 11.1 | 6h | Testausta |
 | 16.1 | 8h | Karmin ja Jasmine |
 | 17.1 | 8h | Karmin ja Jasmine |
+| 18.1 | 8h | Karmin ja Jasmine |
 
-| Yhteensä | 63h |
+| Yhteensä | 71h |
