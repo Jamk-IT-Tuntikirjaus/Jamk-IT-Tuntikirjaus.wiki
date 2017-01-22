@@ -47,8 +47,10 @@
 | 2.12 | 3h | Design studio |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | Koodareiden avustamista |
-
-| Yhteensä | 30h |
+| 16.1 | 8h | Dokkareiden tarkastelu, oikolukeminen, koodareiden avustaminen|
+| 17.1 | 8h | Dokkareiden tarkastelu, oikolukeminen, koodareiden avustaminen|
+| 20.1 | 4h | Testauksen tutkiminen|
+| Yhteensä | 48h |
 
 ## Juha-Matti
 
