@@ -28,7 +28,8 @@
 | 11.1. | 7h | Angularissa bootsrapin käyttöä ja hammerjs asennusta |
 | 16.1. | 8h | Grafiikan tekemistä angularilla sekä hammerjs käyttöönotto testi |
 | 17.1. | 1h | Käyttöönotto dokumentin kääntö Englanniksi |
-| 18.1 | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
+| 18.1. | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
+| 23.1. | 8h | Gitin mergausta, kurssilistan säätämistä jne |
 
 | Yhteensä | 72½h |
 
