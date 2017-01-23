@@ -31,7 +31,7 @@
 | 18.1. | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
 | 23.1. | 8h | Gitin mergausta, kurssilistan säätämistä jne |
 
-| Yhteensä | 72½h |
+| Yhteensä | 80½h |
 
 ## Elli
 
