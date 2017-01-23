@@ -72,7 +72,8 @@
 | 16.1 | 9h | Login template nappi ja kalenteri pohja osittaisella toiminnalla  |
 | 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
 | 18.1 | 5h | Dokumentteja ja Login template säätöä |
-| Yhteensä | 60h |
+| 23.1 | 8h | Projektin komponenttien yhdistelyä, mapas tapaaminen, uml tiedostojen tekoa, esimerkki version pull requestista uml tiedostossa |
+| Yhteensä | 68h |
 
 ## Lauri
 
