@@ -98,9 +98,10 @@
 | 17.1. | 6h | Baasbox pystyyn |
 | 18.1. | 8h | Baasbox toteutuksen suunnittelu ja testaus. Leader palaveri |
 | 22.1. | 1h | Seuraavan viikon valmistelut |
+| 23.1. | 9h | BaasBox service. Mapas check. Gitin oikomista |
 
 
-| Yhteensä | 78,5h |
+| Yhteensä | 87,5h |
 
 ## Simo
 
