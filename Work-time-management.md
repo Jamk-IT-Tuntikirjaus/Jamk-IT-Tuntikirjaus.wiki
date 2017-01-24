@@ -30,8 +30,9 @@
 | 17.1. | 1h | Käyttöönotto dokumentin kääntö Englanniksi |
 | 18.1. | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
 | 23.1. | 8h | Gitin mergausta, kurssilistan säätämistä jne |
+| 24.1. | 8h | Dockerin opettelua ja pystyttämistä |
 
-| Yhteensä | 80½h |
+| Yhteensä | 88½h |
 
 ## Elli
 
