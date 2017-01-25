@@ -177,5 +177,5 @@ And into
     }  
 
 npm install moment  
-    Add this line to the typescript file where you want to use momentjs:
+    Add this line to the typescript file where you want to use momentjs:  
     import * as moment from 'moment';  
