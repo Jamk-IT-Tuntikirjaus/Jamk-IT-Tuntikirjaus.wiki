@@ -48,7 +48,7 @@ Also customer, in this case teacher can take part to testing.
 
 # Karma and Jasmine
 
-With Angular 2 there comes Karma testing framework and Jasmine, which test JavaScript. They work well together. There is also Mocha, QUnit, Jenkins, TravisCi and CircleCi, but we don't use them in this project.
+With Angular 2 there comes Karma testing framework and Jasmine, which test JavaScript. They work well together. There is also Mocha, QUnit, TravisCi and CircleCi, but we maybe don't use them in this project.
 
 # Robot Framework and Selenium
 
