@@ -127,5 +127,7 @@
 | 16.1 | 8h | Karmin ja Jasmine |
 | 17.1 | 8h | Karmin ja Jasmine |
 | 18.1 | 8h | Karmin ja Jasmine |
+| 24.1 | 6h | Suunnittelua |
+| 25.1 | 8h | Robot Framework ja Selenium |
 
-| Yhteensä | 71h |
+| Yhteensä | 85h |
