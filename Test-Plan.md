@@ -52,7 +52,7 @@ With Angular 2 there comes Karma testing framework and Jasmine, which test JavaS
 
 # Robot Framework and Selenium
 
-These top level tests in end of the project may be heavy, but really useful. They are first heavy to learn how to use, but when you learn them, they can test much more than human can test. That is because they are automated.
+These top level tests in end of the project may be heavy, but really useful. They are first heavy to learn how to use, but when you learn them, they can test much more than human can test. That is because they are automated. You must remember you can test much, but you can't test everything.
 
 Sources
 
