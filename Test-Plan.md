@@ -50,6 +50,10 @@ Also customer, in this case teacher can take part to testing.
 
 With Angular 2 there comes Karma testing framework and Jasmine, which test JavaScript. They work well together. There is also Mocha, QUnit, Jenkins, TravisCi and CircleCi, but we don't use them in this project.
 
+# Robot Framework and Selenium
+
+These top level tests in end of the project may be heavy, but really useful. They are first heavy to learn how to use, but when you learn them, they can test much more than human can test. That is because they are automated.
+
 Sources
 
 Wikiapedia : Ohjelmiston testaaminen
