@@ -74,6 +74,7 @@
 | 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
 | 18.1 | 5h | Dokumentteja ja Login template säätöä |
 | 23.1 | 8h | Projektin komponenttien yhdistelyä, mapas tapaaminen, uml tiedostojen tekoa, esimerkki version pull requestista uml tiedostossa |
+| 24.1 | 7h | Staging säätöä, kortti, kalenteri ja login |
 | Yhteensä | 68h |
 
 ## Lauri
