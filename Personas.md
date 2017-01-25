@@ -23,7 +23,7 @@
 * Tero Kukkamäki is 45 years old he is an administrator. 
 
 ### Values
-* He wants to make quick setting change.  
+* He wants to make quick setting changes.  
 ### Group/Segment:
 
   * administrator of the system
