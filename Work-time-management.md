@@ -31,8 +31,9 @@
 | 18.1. | 10h | Progressbar säätöä, käyttöliittymän yhtenäistämistä jne. |
 | 23.1. | 8h | Gitin mergausta, kurssilistan säätämistä jne |
 | 24.1. | 8h | Dockerin opettelua ja pystyttämistä |
+| 25.1. | 12h | Kansion siistimistä, momentjs, värien säätämistä ja muuta kaikkea |
 
-| Yhteensä | 88½h |
+| Yhteensä | 100½h |
 
 ## Elli
 
