@@ -76,8 +76,8 @@
 | 17.1 | 9h | Kalenteri templaten toiminnot pääosin toimivat |
 | 18.1 | 5h | Dokumentteja ja Login template säätöä |
 | 23.1 | 8h | Projektin komponenttien yhdistelyä, mapas tapaaminen, uml tiedostojen tekoa, esimerkki version pull requestista uml tiedostossa |
-| 24.1 | 7h | Staging säätöä, kortti, kalenteri ja login |
-| Yhteensä | 68h |
+| 24.1 | 9h | Staging säätöä, kortti, kalenteri ja login |
+| Yhteensä | 70h |
 
 ## Lauri
 
@@ -104,9 +104,11 @@
 | 18.1. | 8h | Baasbox toteutuksen suunnittelu ja testaus. Leader palaveri |
 | 22.1. | 1h | Seuraavan viikon valmistelut |
 | 23.1. | 9h | BaasBox service. Mapas check. Gitin oikomista |
+| 24.1. | 9h | BaasBox service Ellin kanssa. |
+| 23.1. | 10h | BaasBox service sovellukseen. |
 
 
-| Yhteensä | 87,5h |
+| Yhteensä | 106,5h |
 
 ## Simo
 
