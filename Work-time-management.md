@@ -106,9 +106,10 @@
 | 23.1. | 9h | BaasBox service. Mapas check. Gitin oikomista |
 | 24.1. | 9h | BaasBox service Ellin kanssa. |
 | 23.1. | 10h | BaasBox service sovellukseen. |
+| 29.1. | 2h | Tulevan sprintin valmistelut. |
 
 
-| Yhteensä | 106,5h |
+| Yhteensä | 108,5h |
 
 ## Simo
 
