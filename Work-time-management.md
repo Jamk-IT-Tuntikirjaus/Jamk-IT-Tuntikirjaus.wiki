@@ -32,8 +32,9 @@
 | 23.1. | 8h | Gitin mergausta, kurssilistan säätämistä jne |
 | 24.1. | 8h | Dockerin opettelua ja pystyttämistä |
 | 25.1. | 12h | Kansion siistimistä, momentjs, värien säätämistä ja muuta kaikkea |
+| 30.1. | 10h | Courselistin muokkausta Esan specsejä vastaavimmiksi sekä database suunnittelua | 
 
-| Yhteensä | 100½h |
+| Yhteensä | 110½h |
 
 ## Elli
 
