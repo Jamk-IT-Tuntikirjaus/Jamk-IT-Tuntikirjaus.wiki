@@ -80,7 +80,8 @@
 | 18.1 | 5h | Dokumentteja ja Login template säätöä |
 | 23.1 | 8h | Projektin komponenttien yhdistelyä, mapas tapaaminen, uml tiedostojen tekoa, esimerkki version pull requestista uml tiedostossa |
 | 24.1 | 9h | Staging säätöä, kortti, kalenteri ja login |
-| Yhteensä | 70h |
+| 30.1 | 8h | Baasbox databaseen vähän katsottiin |
+| Yhteensä | 78h |
 
 ## Lauri
 
