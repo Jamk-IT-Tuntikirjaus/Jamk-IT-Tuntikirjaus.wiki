@@ -3,7 +3,7 @@
 author : Ellinoora Aurasmaa & Simo Samuli Salonen 
 
 
-#Analyze of the Project
+#Analysis of the Project
 Kirjoita tähän lyhyt analyysi projektista. 
 
 #Testing Strategy
