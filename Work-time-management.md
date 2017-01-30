@@ -53,8 +53,10 @@
 | 16.1 | 8h | Dokkareiden tarkastelu, oikolukeminen, koodareiden avustaminen|
 | 17.1 | 8h | Dokkareiden tarkastelu, oikolukeminen, koodareiden avustaminen|
 | 20.1 | 8h | Testauksen tutkiminen|
-| 24.1 | h | Baasbox|
-| Yhteensä | 56h |
+| 24.1 | 8h | Baasbox|
+| 24.1 | 6h | Baasboxiin tutustumista|
+| 24.1 | 6h | Dokkareita, Sprinttipalaveri|
+| Yhteensä | 74h |
 
 ## Juha-Matti
 
