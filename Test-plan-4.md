@@ -4,19 +4,40 @@ author : Ellinoora Aurasmaa & Simo Samuli Salonen
 
 
 #Analysis of the Project
+
+Project is very good for normal testing. It contains buttons, text, numbers, days, clock times, courses, hours and school timetables. You can write the hours you are done and then anytime check them. Every teacher have their own space, but administrator or headmaster see some more. 
+
 Kirjoita tähän lyhyt analyysi projektista. 
 
 #Testing Strategy
 Kirjoita tähän suurinpiirtein
+
+I test that code is not broken and there is no fatal or minor errors. I test every part of the program first separately and then together. Changes during project must be also tested. Some automated test are also good.
+
 Step1. Mitä testaat? 
+
+For unit testing I use Jasmine and web testing I use Karma. For integration tests I use Robot Framework for acceptance tests and Selenium to web tests.
+
 Step2. Millä testaat?
+
+I am gonna find clear places where I can put important test. I have learned much but still I may need help from other members of project for example testing practical ideas. Together we will survive!
+
 Step3. Miten testaat?
+
+I try to test in critical and logical times and over 50 % of my time. Testing languages and programming language Angular 2 were new when I started, but I try to survive. 
+
 Step4. Milloin testaat?
 
 #Test Objectives
+
+I try to find important spots and prove they work. If they don't work we must fix them and find solution.
+
 Kirjaa tähän testauksesi tavoitteet.
 
 #Test Deliverables
+
+Most parts of testing programs will work, but it is hard to find something real important testing. I hope That in future testing starts working.
+
 Kirjoita tähän testit ja niiden tulokset
 
 
