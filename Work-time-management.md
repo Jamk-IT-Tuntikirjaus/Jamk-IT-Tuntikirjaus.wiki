@@ -57,7 +57,8 @@
 | 24.1 | 8h | Baasbox|
 | 24.1 | 6h | Baasboxiin tutustumista|
 | 24.1 | 6h | Dokkareita, Sprinttipalaveri|
-| Yhteensä | 74h |
+| 25.1 | 3h | Tappio Linuxia vastaan|
+| Yhteensä | 77h |
 
 ## Juha-Matti
 
