@@ -33,8 +33,9 @@
 | 24.1. | 8h | Dockerin opettelua ja pystyttämistä |
 | 25.1. | 12h | Kansion siistimistä, momentjs, värien säätämistä ja muuta kaikkea |
 | 30.1. | 10h | Courselistin muokkausta Esan specsejä vastaavimmiksi sekä database suunnittelua | 
+| 31.1. | 10h | Courselistan tulisi nyt toimia dynaamisesti, dockerin kanssa tappelua (syylinen olikin labranet)|
 
-| Yhteensä | 110½h |
+| Yhteensä | 120½h |
 
 ## Elli
 
