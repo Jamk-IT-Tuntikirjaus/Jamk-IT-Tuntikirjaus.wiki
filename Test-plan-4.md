@@ -36,7 +36,7 @@ Kirjaa tähän testauksesi tavoitteet.
 
 #Test Delivarebles
 
-Most parts of testing programs will work, but it is hard to find something real important testing. I hope that in future useful testing starts working.
+Most parts of testing programs will work, but it is hard to find something real important testing. I hope that in future everything useful testing starts working.
 
 Kirjoita tähän testit ja niiden tulokset
 
