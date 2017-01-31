@@ -24,7 +24,7 @@ I am gonna find clear places where I can put important test. I have learned much
 
 Step3. Miten testaat?
 
-I try to test in critical and logical times and over 50 % of my time. Testing languages and programming language Angular 2 were new when I started, but I try to survive. 
+I try to test in critical and logical time spots and over 50 % of my time. Testing languages and programming language Angular 2 were new when I started, but I try to survive. 
 
 Step4. Milloin testaat?
 
