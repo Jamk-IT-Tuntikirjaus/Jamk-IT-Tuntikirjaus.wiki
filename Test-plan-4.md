@@ -34,9 +34,9 @@ I try to find important spots and prove they work. If they don't work we must fi
 
 Kirjaa tähän testauksesi tavoitteet.
 
-#Test Deliverables
+#Test Delivarebles
 
-Most parts of testing programs will work, but it is hard to find something real important testing. I hope That in future testing starts working.
+Most parts of testing programs will work, but it is hard to find something real important testing. I hope that in future useful testing starts working.
 
 Kirjoita tähän testit ja niiden tulokset
 
