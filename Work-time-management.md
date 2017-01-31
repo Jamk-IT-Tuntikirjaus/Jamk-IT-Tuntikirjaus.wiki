@@ -138,5 +138,7 @@
 | 18.1 | 8h | Karmin ja Jasmine |
 | 24.1 | 6h | Suunnittelua |
 | 25.1 | 8h | Robot Framework ja Selenium |
+| 30.1 | 8h | Kielen ja testauskielten opiskelua |
+| 31.1 | 8h | Kielen ja testauskielten opiskelua |
 
 | Yhteensä | 85h |
