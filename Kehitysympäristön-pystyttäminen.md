@@ -181,3 +181,13 @@ npm install moment
 
     Add this line to the typescript file where you want to use momentjs:  
     import * as moment from 'moment';  
+  
+  
+## Docker  
+0. Go to the folder where the project is using cd
+1. If you haven't built an image yet, go ahead and do it by running sudo docker build -t desiredtagname .  
+The -t stands for tag and is meant to make the image more readable. The . tells docker to look for a docker file  
+in the same folder as you are in.  
+2. When the image has finished building you should see the image on the list by running sudo docker images.  
+3. Then you can run the image with sudo docker run -p 3000:3000 desiredtagname  
+-p stands for port and you can specify the port and you can specify the to and from eg. change 2000:3000 and the   website would be found in localhost:2000. The port after the : specifies the port inside the docker container.  
