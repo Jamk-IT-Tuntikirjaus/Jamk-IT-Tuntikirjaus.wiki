@@ -141,4 +141,4 @@
 | 30.1 | 8h | Kielen ja testauskielten opiskelua |
 | 31.1 | 8h | Kielen ja testauskielten opiskelua |
 
-| Yhteensä | 85h |
+| Yhteensä | 101h |
