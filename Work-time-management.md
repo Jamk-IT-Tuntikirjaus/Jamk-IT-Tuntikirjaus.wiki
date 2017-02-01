@@ -34,8 +34,9 @@
 | 25.1. | 12h | Kansion siistimistä, momentjs, värien säätämistä ja muuta kaikkea |
 | 30.1. | 10h | Courselistin muokkausta Esan specsejä vastaavimmiksi sekä database suunnittelua | 
 | 31.1. | 10h | Courselistan tulisi nyt toimia dynaamisesti, dockerin kanssa tappelua (syylinen olikin labranet)|
+| 1.2. | 5h | Css tyylittelyä, responsiivista suunnittelua ja värimaailman kanssa leikkimistä |
 
-| Yhteensä | 120½h |
+| Yhteensä | 125½h |
 
 ## Elli
 
