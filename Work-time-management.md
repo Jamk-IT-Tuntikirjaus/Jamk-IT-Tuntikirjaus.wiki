@@ -83,7 +83,9 @@
 | 23.1 | 8h | Projektin komponenttien yhdistelyä, mapas tapaaminen, uml tiedostojen tekoa, esimerkki version pull requestista uml tiedostossa |
 | 24.1 | 9h | Staging säätöä, kortti, kalenteri ja login |
 | 30.1 | 8h | Baasbox databaseen vähän katsottiin |
-| Yhteensä | 78h |
+| 31.1 | 8h | Baasbox database tiedoston korjausta, baasbox apia ja curl haku scripti sen testaamiseen |
+| 1.2 | 6h | Baasbox dataa ja backup githubiin, karman kokeilu onnistui calenderview objektissa .spec.ts tiedosto päätteellä, jonka karma hakee automaattisesti webpack:n perus asetuksilla /src kansion sisältä. |
+| Yhteensä | 92h |
 
 ## Lauri
 
