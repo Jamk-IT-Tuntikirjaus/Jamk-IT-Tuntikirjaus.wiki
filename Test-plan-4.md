@@ -5,7 +5,7 @@ author : Ellinoora Aurasmaa & Simo Samuli Salonen
 
 #Analysis of the Project
 
-Project is very good for normal testing. It contains buttons, text, numbers, days, clock times, courses, hours and school timetables. You can write the hours you are done and then anytime check them. Every teacher have their own space, but administrator or headmaster see some more. 
+Project is very good for normal testing. It contains buttons, text, numbers, days, clock times, courses, hours and school timetables. You can write the hours you are done and then anytime check them. Every teacher have their own view, but administrator or heads of the teaching see some more. 
 
 Kirjoita tähän lyhyt analyysi projektista. 
 
