@@ -35,8 +35,9 @@
 | 30.1. | 10h | Courselistin muokkausta Esan specsejä vastaavimmiksi sekä database suunnittelua | 
 | 31.1. | 10h | Courselistan tulisi nyt toimia dynaamisesti, dockerin kanssa tappelua (syylinen olikin labranet)|
 | 1.2. | 5h | Css tyylittelyä, responsiivista suunnittelua ja värimaailman kanssa leikkimistä |
+| 6.2. | 5h | Css tyylittelyä ja courselist ryhmittely keväälle ja syksylle |
 
-| Yhteensä | 125½h |
+| Yhteensä | 130½h |
 
 ## Elli
 
