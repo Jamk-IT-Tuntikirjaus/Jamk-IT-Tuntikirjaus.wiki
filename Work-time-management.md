@@ -119,9 +119,12 @@
 | 24.1. | 9h | BaasBox service Ellin kanssa. |
 | 23.1. | 10h | BaasBox service sovellukseen. |
 | 29.1. | 2h | Tulevan sprintin valmistelut. |
+| 30.1. | 8h | Sprintin aloitus. Haka loginin selvitys | 
+| 31.1. | 8h | Ei tehdä haka loginia. Yhteistä työskentelyä baasboxin parissa|
+| 1.2. | 8h | Palvelun toiminnan uudelleen kartoittamista |
+| 6.2. | 8h | Baasboxin oman ACL loginin ja logoutin implementointia |
 
-
-| Yhteensä | 108,5h |
+| Yhteensä | 140,5h |
 
 ## Simo
 
