@@ -36,4 +36,6 @@ author: Simo Samuli Salonen
 
 # Docker
 
+add a .gitlab-ci.yml file 
+
 Lähde : https://about.gitlab.com/gitlab-ci/
