@@ -1,5 +1,7 @@
 author: Simo Samuli Salonen
 
+# Englanniksi runners, suomeksi juoksijat
+
 -Hae tietoa googlesta sanalla "gitlab ci". Kannattaakin käydä läpi ohjeet.
 
 -Jaetussa moodissa älä käytä salaista/herkkää tietoa
@@ -16,6 +18,9 @@ author: Simo Samuli Salonen
 
 -Määritellyssä projektissa on nimensä mukaisesti omat erikoisominaisuutensa. Tässä voidaan määrittää esim. yksi ohjelmoija tekemään jonkun erikoisosan ja tällöin ohjelmoijan ei tarvitse keskittyä muuhun. Tosin ohjelmoijalle voidaan määrittää muitakin tehtäviä, muttei automaattisesti vaan erikseen manuaalisesti.
 
+-GitLab Runner:ia ei suositella ajettavaksi samalla koneella, koska se voi kuluttutaa (työkalujen mukaan) muistia ja koska eri koneella asennettuna se on tietoturvallisempaa varsinkin itseasentuvilla ohjelmilla. Kun käytät ci ominaisuuksia, käytä eri konetta.
+
+-Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
 
 
 Lähde : https://about.gitlab.com/gitlab-ci/
