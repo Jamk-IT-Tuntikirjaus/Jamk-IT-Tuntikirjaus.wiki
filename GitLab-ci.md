@@ -2,7 +2,7 @@ author: Simo Samuli Salonen
 
 # Englanniksi runners, suomeksi juoksijat
 
-# Kannattaa olla varovainen rekisterien eli salasanojen kanssa, koska ulkopuoliset voivat päästä muokkaamaan niillä koodia!!
+# Kannattaa olla varovainen rekisterien eli salasanojen kanssa, koska ulkopuoliset voivat päästä muokkaamaan niillä koodia!! (Tätä olisi hyvä selvittää vielä lisää!!)
 
 -Hae tietoa googlesta sanalla "gitlab ci". Kannattaakin käydä läpi ohjeet.
 
