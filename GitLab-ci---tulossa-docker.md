@@ -34,4 +34,6 @@ author: Simo Samuli Salonen
 
 - Yhteisestä runnerista voi tehdä määritellyn, mutta ei päinvastoin.
 
+# Docker
+
 Lähde : https://about.gitlab.com/gitlab-ci/
