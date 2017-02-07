@@ -32,4 +32,6 @@ author: Simo Samuli Salonen
 
 - "Tagit" auttavat ohjelmoijaa etsimään omaa koodia.
 
+- Yhteisestä runnerista voi tehdä määritellyn, mutta ei päinvastoin.
+
 Lähde : https://about.gitlab.com/gitlab-ci/
