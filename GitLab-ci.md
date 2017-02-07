@@ -30,5 +30,6 @@ author: Simo Samuli Salonen
 
 - GitLabista haetaan käsittääkseni rekisteri, joka on käsittääkseni eräänlainen salasana jolla aktivoidaan.
 
+- "Tagit" auttavat ohjelmoijaa etsimään omaa koodia.
 
 Lähde : https://about.gitlab.com/gitlab-ci/
