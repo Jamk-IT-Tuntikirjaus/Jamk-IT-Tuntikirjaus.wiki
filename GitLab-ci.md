@@ -24,5 +24,9 @@ author: Simo Samuli Salonen
 
 -Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
 
+- Voit rekisteröidä vain jaetun jos olet ylläpitäjä (en tiedä miksei mahdollista määriteltyä)
+
+- GitLabista haetaan käsittääkseni rekisteri, joka on käsittääkseni eräänlainen salasana jolla aktivoidaan.
+
 
 Lähde : https://about.gitlab.com/gitlab-ci/
