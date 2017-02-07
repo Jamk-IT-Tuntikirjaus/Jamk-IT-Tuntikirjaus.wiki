@@ -63,7 +63,9 @@
 | 25.1 | 4h | Tappio Linuxia vastaan|
 | 1.2 | 3h | Dokkareita|
 | 2.2 | 3h | Baasbox opiskelua|
-| Yhteensä | 84h |
+| 6.2 | 4h | Logout laurin kanssa|
+| 7.2 | 6h | Logout laurin kanssa|
+| Yhteensä | 94h |
 
 ## Juha-Matti
 
