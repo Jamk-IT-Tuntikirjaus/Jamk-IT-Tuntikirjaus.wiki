@@ -4,21 +4,23 @@ author: Simo Samuli Salonen
 
 -Hae tietoa googlesta sanalla "gitlab ci". Kannattaakin käydä läpi ohjeet.
 
--Jaetussa moodissa älä käytä salaista/herkkää tietoa
+-Valinta jaetun/yhteisen/shared ja määritellyn/specified välillä tehdään rekisteröinnissä asennuksen jälkeen.
 
--Jaetussa/Yhteisessä kaikki käännetään (shared)
+-Jaetussa moodissa älä käytä salaista/herkkää tietoa.
 
--Määritellyssä vain valitut käännetään (specified)
+-Jaetussa/Yhteisessä kaikki käännetään (shared).
 
--Määritellyssä ajaa vain määritelty projekti
+-Määritellyssä vain valitut käännetään (specified).
 
--Jaetussa voi ajaa mitä tahanssa, joka on valittu optiolla "Allow shared runners"
+-Määritellyssä ajaa vain määritelty projekti.
+
+-Jaetussa voi ajaa mitä tahanssa, joka on valittu optiolla "Allow shared runners".
 
 -Jaettussa samantapaisia ohjelmia. Sen sijaan, että moni tekee monta projektia, harva tekee monta samanlaista projektia. Tällöin on helpompi ylläpitää ja päivittää ajajia.
 
 -Määritellyssä projektissa on nimensä mukaisesti omat erikoisominaisuutensa. Tässä voidaan määrittää esim. yksi ohjelmoija tekemään jonkun erikoisosan ja tällöin ohjelmoijan ei tarvitse keskittyä muuhun. Tosin ohjelmoijalle voidaan määrittää muitakin tehtäviä, muttei automaattisesti vaan erikseen manuaalisesti.
 
--GitLab Runner:ia ei suositella ajettavaksi samalla koneella, koska se voi kuluttutaa (työkalujen mukaan) muistia ja koska eri koneella asennettuna se on tietoturvallisempaa varsinkin itseasentuvilla ohjelmilla. Kun käytät ci ominaisuuksia, käytä eri konetta.
+-GitLab Runner:ia ei suositella ajettavaksi samalla koneella, koska se voi kuluttaa (työkalujen mukaan) muistia ja koska eri koneella asennettuna se on tietoturvallisempaa varsinkin itseasentuvilla ohjelmilla. Kun käytät ci ominaisuuksia, käytä eri konetta.
 
 -Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
 
