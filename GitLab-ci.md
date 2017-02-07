@@ -2,6 +2,8 @@ author: Simo Samuli Salonen
 
 # Englanniksi runners, suomeksi juoksijat
 
+# Kannattaa olla varovainen rekisterien eli salasanojen kanssa, koska ulkopuoliset voivat päästä muokkaamaan niillä koodia!!
+
 -Hae tietoa googlesta sanalla "gitlab ci". Kannattaakin käydä läpi ohjeet.
 
 -Valinta jaetun/yhteisen/shared ja määritellyn/specified välillä tehdään rekisteröinnissä asennuksen jälkeen.
