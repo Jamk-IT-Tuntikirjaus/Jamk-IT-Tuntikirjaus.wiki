@@ -1,0 +1,1 @@
+-Alpine image on nopeampi (kevyempi) kuin ruby
