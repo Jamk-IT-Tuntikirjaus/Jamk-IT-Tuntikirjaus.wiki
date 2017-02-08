@@ -153,5 +153,8 @@
 | 25.1 | 8h | Robot Framework ja Selenium |
 | 30.1 | 8h | Kielen ja testauskielten opiskelua |
 | 31.1 | 8h | Kielen ja testauskielten opiskelua |
+| 1.2  | 8h | Kielen ja testauskielten opiskelua |
+| 7.2  | 8h | GitLab CI ja docker opiskelua |
+| 8.2  | 8h | GitLab CI ja docker opiskelua |
 
-| Yhteensä | 101h |
+| Yhteensä | 117h |
