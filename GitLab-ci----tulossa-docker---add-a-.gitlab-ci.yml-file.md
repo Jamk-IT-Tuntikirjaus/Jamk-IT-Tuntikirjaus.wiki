@@ -36,14 +36,17 @@ author: Simo Samuli Salonen
 
 # .gitlab-ci.yml
 
-- Repositoryn juuressa.
+-Repositoryn juuressa.
 
-- Katsoo tiedoston kun pushataan.
+-Katsoo tiedoston kun pushataan.
 
-- Käytä spaceja ei tabeja.
+-Käytä spaceja ei tabeja.
 
 
 # Docker
+
+-Docker Engine rakentamaan ja testaamaan docker-pohjaisia projekteja. Myös docker-compose (multi-container) yms..
+
 
 add a .gitlab-ci.yml file 
 
