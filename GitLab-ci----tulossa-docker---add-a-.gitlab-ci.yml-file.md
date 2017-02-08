@@ -24,15 +24,15 @@ author: Simo Samuli Salonen
 
 -GitLab Runner:ia ei suositella ajettavaksi samalla koneella, koska se voi kuluttaa (työkalujen mukaan) muistia ja koska eri koneella asennettuna se on tietoturvallisempaa varsinkin itseasentuvilla ohjelmilla. Kun käytät ci ominaisuuksia, käytä eri konetta.
 
--Asennuksessa on oma rekisteritöimisensä Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
+-Asennuksessa on oma rekisteritöimisensä. Asentaminen on muuten helppoa ohjeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
 
-- Voit rekisteröidä vain jaetun jos olet ylläpitäjä (en tiedä miksei mahdollista määriteltyä)
+-Voit rekisteröidä vain jaetun jos olet ylläpitäjä (en tiedä miksei mahdollista määriteltyä)
 
-- GitLabista haetaan käsittääkseni rekisteri, joka on käsittääkseni eräänlainen salasana jolla aktivoidaan.
+-GitLabista haetaan käsittääkseni rekisteri, joka on käsittääkseni eräänlainen salasana jolla aktivoidaan.
 
-- "Tagit" auttavat ohjelmoijaa etsimään omaa koodia.
+-"Tagit" auttavat ohjelmoijaa etsimään omaa koodia.
 
-- Yhteisestä runnerista voi tehdä määritellyn, mutta ei päinvastoin.
+-Yhteisestä runnerista voi tehdä määritellyn, mutta ei päinvastoin.
 
 # Docker
 
