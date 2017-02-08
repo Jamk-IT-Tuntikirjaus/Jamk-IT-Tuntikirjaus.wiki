@@ -34,6 +34,15 @@ author: Simo Samuli Salonen
 
 -Yhteisestä runnerista voi tehdä määritellyn, mutta ei päinvastoin.
 
+# .gitlab-ci.yml
+
+- Repositoryn juuressa.
+
+- Katsoo tiedoston kun pushataan.
+
+- Käytä spaceja ei tabeja.
+
+
 # Docker
 
 add a .gitlab-ci.yml file 
