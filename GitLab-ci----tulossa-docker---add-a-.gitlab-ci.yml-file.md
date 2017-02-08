@@ -24,7 +24,7 @@ author: Simo Samuli Salonen
 
 -GitLab Runner:ia ei suositella ajettavaksi samalla koneella, koska se voi kuluttaa (työkalujen mukaan) muistia ja koska eri koneella asennettuna se on tietoturvallisempaa varsinkin itseasentuvilla ohjelmilla. Kun käytät ci ominaisuuksia, käytä eri konetta.
 
--Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
+-Asennuksessa on oma rekisteritöimisensä Asentaminen on muuten helppoa ohejeiden mukaan, mutta rekisteröintiosuus vaatii enemmän osaamista. Lauri varmaan voi auttaa?
 
 - Voit rekisteröidä vain jaetun jos olet ylläpitäjä (en tiedä miksei mahdollista määriteltyä)
 
