@@ -44,7 +44,7 @@
 
 | Date | Time | Aihe |
 |:-:|:-:|:-:|
-| 28.9 | 3h | Eka tapaaminen asiakkaan kanssa |
+| 28.9 | 6h | Eka tapaaminen asiakkaan kanssa |
 | 5.10 | 2h | Tapaaminen asiakkaan kanssa D322B |
 | 10.10 | 1½h | Tapaaminen D322B:ssä |
 | 24.10 | 1½h | Katselmointi |
@@ -52,7 +52,7 @@
 | 7.11| 1h | Vaatimusmäärittely |
 | 9.11 | 1h | Mapas tapaaminen |
 | 30.11 | 2h |Oikolukemista |
-| 2.12 | 3h | Design studio |
+| 2.12 | 6h | Design studio |
 | 9.1. | 8h | Projektitilan siistimistä, environmentin pystytys, githubin kanssa säätäminen |
 | 10.1. | 6h | Koodareiden avustamista |
 | 16.1 | 8h | Dokkareiden tarkastelu, oikolukeminen, koodareiden avustaminen|
@@ -61,12 +61,13 @@
 | 24.1 | 8h | Baasbox|
 | 24.1 | 6h | Baasboxiin tutustumista|
 | 24.1 | 6h | Dokkareita, Sprinttipalaveri|
-| 25.1 | 4h | Tappio Linuxia vastaan|
-| 1.2 | 3h | Dokkareita|
-| 2.2 | 3h | Baasbox opiskelua|
-| 6.2 | 4h | Logout laurin kanssa|
+| 25.1 | 6h | Tappio Linuxia vastaan|
+| 1.2 | 6h | Dokkareita|
+| 2.2 | 6h | Baasbox opiskelua|
+| 6.2 | 6h | Logout laurin kanssa|
 | 7.2 | 6h | Logout laurin kanssa|
-| Yhteensä | 94h |
+| 6.2. | 8h | Koodareiden avustamista |
+| Yhteensä | 116h |
 
 ## Juha-Matti
 
