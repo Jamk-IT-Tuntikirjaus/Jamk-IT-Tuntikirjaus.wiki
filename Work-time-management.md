@@ -39,8 +39,9 @@
 | 7.2. | 6½h | Css tyylittelyä ja courselistin funktionaalisuutta |
 | 8.2. | 4h | Faviconin säätöä jne. |
 | 13.2. | 6h | Faviconin piirtäminen jne. |
+| 14.2. | 10h | Docker-Compose, title nimet, reitityksiä, admin sivun alkua |
 
-| Yhteensä | 147h |
+| Yhteensä | 157h |
 
 ## Elli
 
