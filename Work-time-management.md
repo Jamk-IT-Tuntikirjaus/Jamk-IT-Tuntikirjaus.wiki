@@ -37,8 +37,10 @@
 | 1.2. | 5h | Css tyylittelyä, responsiivista suunnittelua ja värimaailman kanssa leikkimistä |
 | 6.2. | 5h | Css tyylittelyä ja courselist ryhmittely keväälle ja syksylle |
 | 7.2. | 6½h | Css tyylittelyä ja courselistin funktionaalisuutta |
+| 8.2. | 4h | Faviconin säätöä jne. |
+| 13.2. | 6h | Faviconin piirtäminen jne. |
 
-| Yhteensä | 137h |
+| Yhteensä | 147h |
 
 ## Elli
 
