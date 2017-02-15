@@ -16,7 +16,7 @@ I test that code is not broken and there is no fatal or minor errors. I test eve
 For unit testing I use Jasmine and for web testing I use Karma. For integration tests I use GitLab CI and I use Robot Framework for acceptance tests and Selenium to web tests.
 
 
-I am gonna find clearly critical places where I can put important test, which are crucial for safe working of program. I have learned much but still I may need help from other members of project for example testing practical ideas. Together we will survive!
+(I am gonna) find clearly critical places where I can put important test, which are crucial for safe working of program. I have learned much but still I may need help from other members of project for example testing practical ideas. Together we will survive!
 
 
 I try to test in critical and logical time spots and over 50 % of my time. Testing languages and programming language Angular 2 were new when I started, but I try to survive. 
