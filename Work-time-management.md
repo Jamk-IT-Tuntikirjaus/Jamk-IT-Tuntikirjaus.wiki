@@ -69,8 +69,12 @@
 | 2.2 | 6h | Baasbox opiskelua|
 | 6.2 | 6h | Logout laurin kanssa|
 | 7.2 | 6h | Logout laurin kanssa|
-| 6.2. | 8h | Koodareiden avustamista |
-| Yhteensä | 116h |
+| 6.2. | 8h | Koodareiden avustamista |wf
+| 7.2. | 6h | Dokumentteja, koodaajien avustamista, oikolukemista |
+| 8.2. | 4h | Dokumenttien viimeistelyä |
+| 13.2. | 6h | Koodaajien seuraamista, dokumenttien viimeistelyä |
+| 14.2. | 4h | Koodaajien seuraamista, dokumenttien viimeistelyä. |
+| Yhteensä | 136h |
 
 ## Juha-Matti
 
