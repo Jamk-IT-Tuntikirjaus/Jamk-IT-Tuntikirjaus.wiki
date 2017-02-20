@@ -16,10 +16,10 @@ I test that code is not broken and there is no fatal or minor errors. I test eve
 For unit testing I use Jasmine and for web testing I use Karma. For integration tests I use GitLab CI and I use Robot Framework for acceptance tests and Selenium to web tests.
 
 
-(I am gonna) find clearly critical places where I can put important test, which are crucial for safe working of program. I have learned much but still I may need help from other members of project for example testing practical ideas. Together we will survive!
+(I am gonna) find clearly critical places where I can put important test, which are crucial for safe working of program.( I have learned much but still I may need help from other members of project for example testing practical ideas. Together we will survive!) - Ei oikein kuulu testisuunnitelmaan, laita oppimispäiväkirjaan -
 
 
-I try to test in critical and logical time spots and over 50 % of my time. Testing languages and programming language Angular 2 were new when I started, but I try to survive. 
+I try to test in critical and logical time spots and over 50 % of my time. (Testing languages and programming language Angular 2 were new when I started, but I try to survive.) - Ei oikein kuulu testisuunnitelmaan, laita oppimispäiväkirjaan -
 
 #Test Objectives
 
@@ -35,3 +35,4 @@ Kirjoita tähän testit ja niiden tulokset
 
 Tästä linkistä löydät lisäapua: http://www.guru99.com/what-everybody-ought-to-know-about-test-planing.html
 Sinun ei tarvitse tehdä esittelyjä eri testausmetodeista. Testisuunnitelma on suunnitelma testauksesta, ei esitelmä testauksesta :) 
+https://github.com/JAMK-IT/TTOS0800-Ohjelmistoprojekti/blob/master/pohja-paatestaussuunnitelma.md <- Narsu kävi ja lukaisi tätä ja sano että tästä linkistä löytyy vinkkejä. 
