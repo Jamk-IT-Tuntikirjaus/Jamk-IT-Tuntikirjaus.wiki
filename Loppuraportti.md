@@ -16,12 +16,12 @@
 # 3.	Issues and Solutions
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
-##3.1.	Ongelmat suunnittelussa
-##3.2.	Ongelmat toteutuksessa
-##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+##3.1.	Issues in planning
+##3.2.	Issues in achievement
+##3.3.	Other issues or risks 
 
 # 4.	Summary
-## 4.1.	Keskeiset opit
+## 4.1.	Learning
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
