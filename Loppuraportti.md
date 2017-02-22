@@ -1,34 +1,34 @@
-# 1.	JOHDANTO	
+# 1.	Introduction	
 * Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
 * Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
-# 2.	TEHTÄVÄ, TAVOITE, TULOKSET
+# 2. Assignment, Goal, Result
 
 ## 2.1.	Yhteenveto projektin toteumasta
 * Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
 
-## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
+## 2.2.	 Success of the project (Plan vs. Outcome)
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
 •	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
 •	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
 •	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
-# 3.	ONGELMAT JA NIIDEN RATKAISUT
+# 3.	Issues and Solutions
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
 ##3.1.	Ongelmat suunnittelussa
 ##3.2.	Ongelmat toteutuksessa
 ##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 
-# 4.	YHTEENVETO
+# 4.	Summary
 ## 4.1.	Keskeiset opit
 * Opitut asiat esim. henkilöittäin ja/tai vaiheittain
 * Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
 
-## 4.2.	Itsearviointi
+## 4.2.	Self-assessment
 * Arvioikaa seuraavia:
 
-### 4.2.1.	Ryhmätyö
+### 4.2.1.	Teamwork
 •	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
 •	erilaisuuden hyödyntäminen
 •	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
@@ -41,7 +41,7 @@
 •	kriisit ja niistä selviäminen 
 •	oman työn kriittinen kehittäminen	
 
-### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
+### 4.2.2.	Systematic planning (project work) 
 •	suunnitelmat
 •	mitä tehty?
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
@@ -54,7 +54,7 @@
 •	projektiprosessin dokumentointi (mm. muistiot eri palavereista)
 •	projektiprosessin hallinta
 
-### 4.2.3.	Vuorovaikutus
+### 4.2.3.	Interaction
 •	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
 •	tiedonhankinta (toimeksiantajalta tiedon saaminen)
 •	haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
@@ -73,14 +73,14 @@
 •	yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
 •	vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
 
-### 4.2.4.	Asenne
+### 4.2.4.	Attitude
 •	tehtävään 
 •	oppimiseen 
 •	ongelmiin
 •	ote projektista sen eri vaiheissa
 •	palautehakuisuus
 
-### 4.2.5.	Tulos
+### 4.2.5.	Result
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
 •	mitkä ovat projektin tulokset? 
 •	kuinka hyviä tuotokset ovat?
@@ -88,10 +88,10 @@ Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuoliste
 •	tulosten arvo organisaatiolle ja muille tahoille
 •	jatkotoimenpiteet
 
-## 4.3.	Arvosanaehdotukset
+## 4.3.	Grade proposal
 * Mikä on mielestänne arvosana, jonka ansaitsemme em. kriteerien perusteella?
 * Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan (tai työhön vähäisesti osallistunut huonomman)
 
-# LÄHTEET
+# SOURCES 
 
-# LIITTEET
+# ATTACHMENT 
