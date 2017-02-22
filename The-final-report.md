@@ -2,6 +2,7 @@
 * Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
 * Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
+This is final report of Esatime. It contains summary of the project. List of issues and solutions. Thoughts of teamwork. 
 Parties of the organization|	Role
 --- | ---
 Mäkinen Lauri|	Project manager, developer
