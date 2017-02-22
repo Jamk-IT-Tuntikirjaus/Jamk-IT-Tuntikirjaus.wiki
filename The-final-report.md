@@ -2,6 +2,16 @@
 * Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
 * Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
+Parties of the organization|	Role
+--- | ---
+Mäkinen Lauri|	Project manager, developer
+Manninen Eetu|	Developer
+Kokkonen Juha-Matti|	Developer
+Salonen Simo| Developer
+Ellinoora Aurasmaa| Secretary, developer
+Rintamäki Marko|	Supervisor
+Salmikangas Esa|	Client
+
 # 2. Assignment, Goal, Result
 
 ## 2.1.	Summary of the projects Actual results
