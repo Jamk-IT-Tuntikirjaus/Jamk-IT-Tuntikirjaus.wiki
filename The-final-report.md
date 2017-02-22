@@ -162,5 +162,8 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 * We think that we deserve a 5 as a team. We have spent a lot of time working on this project and we have learned A LOT of new things that will be useful for us in the future.
 
 # SOURCES 
-
+[Communication plan](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki/Communication-plan)
+[Setting up the workspace](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki/Kehitysymp%C3%A4rist%C3%B6n-pystytt%C3%A4minen)
+[Project plan](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki/Project-plan)
+[Technical documentation](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus/wiki/Technical-documentation)
 # ATTACHMENT 
