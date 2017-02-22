@@ -36,7 +36,7 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 # 4.	Summary
 ## 4.1.	Learning
 
-1. Lauri Mäkinen:  
+### Lauri Mäkinen:  
 * Leadership
 * Project management
 * Customer interface work
@@ -50,7 +50,7 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 * Git command line
 * Management 3.0
 
-2. Eetu Manninen
+### Eetu Manninen  
 * Web page design
 * Lean UX-design
 * Angular2
@@ -67,7 +67,7 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 * Git command line
 * Photo shopping 
 
-3. Ellinoora Aurasmaa
+### Ellinoora Aurasmaa  
 * Linux
 * Virtual machine
 * A little bit of angular2
@@ -81,7 +81,7 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 * XML
 * Git command line
 
-4. Juha-Matti Kokkonen
+### Juha-Matti Kokkonen  
 * Baasbox
 * Baasbox database
 * Json
@@ -97,7 +97,7 @@ Alarm clocks, especially apple alarm clocks, they are not designed user friendli
 * Command line script from file
 * Git command line
 
-5. Simo Salonen
+### Simo Salonen  
 * Testing
 * Test documentation
 * Test chain
