@@ -4,7 +4,7 @@
 
 # 2. Assignment, Goal, Result
 
-## 2.1.	Yhteenveto projektin toteumasta
+## 2.1.	Summary of the projects Actual results
 * Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
 
 ## 2.2.	 Success of the project (Plan vs. Outcome)
