@@ -1,6 +1,6 @@
 #Test plan
 
-author : Ellinoora Aurasmaa & Simo Samuli Salonen 
+author : Simo Samuli Salonen 
 
 
 #Analysis of the Project
